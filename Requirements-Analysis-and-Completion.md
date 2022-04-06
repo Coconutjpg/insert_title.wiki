@@ -1,0 +1,194 @@
+# **Requirements Analysis and Completion** #
+
+## Requirements Analysis ##
+
+Requirements need to be documented; traceable; actionable and testable. Due to the nature of sprint 1, which served as an intro to the Scrum-Agile methodology, the acceptance tests will be done in future sprints. Thus, for now, we will focus on the requirements being traceable and actionable, as by default this serves as documentation.
+The following 5 user stories were given by the customer for this sprint:
+1.	A registered user must be able to log in
+2.	A new user must be able to register
+3.	There should be a landing/home screen
+4.	There should be a minimum of 2 categories with 5 products in each
+5.	The users’ passwords must be hashed for security purposes
+
+In the sprint planning, we decided to split the project into several categories, with each member of the team choosing which category they would like to be a part of. The list of the categories and the corresponding members (in numerical order of student number) is as follows:
+•	Admin: Nelson Okafor (2323965); Duran Reddy (2353785)
+•	Back-end: Michael Coker (2277795); Dylan Tjabring (2302997); Ama Commey (2312836); Yoshailen Michael (2338894); Hewitt Nyambalo (2362907)
+•	Database: Liam Carstens (2304903); Duran Reddy (2353785)
+•	Front-End: Michael Coker (2277795); Ama Commey (2312836); Hewitt Nyambalo (2362907); Nelson Okafor (2323965)
+•	GitHub: Yoshailen Michael (2338894); Hewitt Nyambalo (2362907)
+•	Testing: Dylan Tjabring (2302997); Liam Carstens (2304903); Yoshailen Michael (2338894); 
+It should also be noted that Ama and Dylan only joined the Front-end and Testing teams later on in the cycle as there was assistance required there.
+
+We decided to divide the requirements into tasks based on what each team would need to do to accomplish said tasks. All these tasks were individually considered and made by each team respectively on the day of the first meeting with the client (21/03/2022). The following represents how each team split up the tasks that they created based on the relevant user story.
+
+
+### Admin: (Nelson, Duran) ###
+
+• No tasks here are related to the user stories, this role is solely used to keep track of events and items as well as the creation of the necessary documentation for each sprint.
+
+
+
+### Back-End: (Michael, Dylan, Ama, Yoshailen, Hewitt) ###
+1) A registered user must be able to log in
+> a) Must get the user’s entered an email address and password
+
+> b) There must be a button/hyperlink to the registration page and home page
+
+> c) Must return the user to the home page when they successfully log in
+
+2) A new user must be able to register
+> a) Must get the relevant details entered by the user (first name; last name; email; password; confirm password; date of birth; mobile number)
+
+> b) There must be a button/hyperlink to the login page and home page
+
+> c) Add validation tests for the entered names, password, and date of birth (no need to email as the front end covers it)
+
+3) There should be a landing/home screen
+> a) There must be a button/hyperlink to the registration page and login page
+
+> b) All the products must be shown
+
+> c) Must be able to sort/filter the products shown
+
+> d) Show the user’s name so that they know that they are logged in
+
+4) There should be a minimum of 2 categories with 5 products in each
+> a) Display the products in the right categories
+
+> b) The filtering/sorting system must work
+
+> c) Products must be able to be dynamically added
+
+5) The users’ passwords must be hashed for security purposes
+> a) Don’t have to worry about this as this is done by the DBMS
+
+
+
+### Database: (Liam, Duran) ###
+1) A registered user must be able to log in
+> a) Using the entered email and password, pass the correct auth token to the back-end if the details match; if the details don’t match pass an error 
+     back
+
+2) A new user must be able to register
+> a) Create a new user with the given data (first name; last name; email; password; date of birth; mobile number), if the entered email address does not 
+     have an account already
+
+> b) Create a document for that user in the User Collection
+
+3) There should be a landing/home screen
+> a) All the products should be able to be returned to the backend when the respective function is called
+
+> b) The correct products are returned when given a specific query
+
+4) There should be a minimum of 2 categories and 5 products in each category
+> a) Create the collection for categories with the respective category documents
+
+> b) Create a collection of products with the products having a reference to the category that they belong to
+
+5) The users’ passwords must be hashed for security purposes
+> a) Set up Firebase's authentication system
+
+
+
+### Front-End: (Michael, Ama, Hewitt, Nelson) ###
+1) A registered user must be able to log in
+> a) There must be email and password elements for the users to insert their details
+
+> b) There must be a button to login 
+
+> c) There must be hyperlinks to the registration and home pages
+
+2) A new user must be able to register
+> a) The following elements must be added so that the user can enter their details: first name; last name; email; password; confirm password; date of 
+     birth; mobile number
+
+> b) There must be a button to register
+
+> c) There must be hyperlinks to the login and home pages
+
+3) There should be a landing/home screen
+> a) There must be hyperlinks to the login and registration pages
+
+> b) The products must be able to be shown on the home screen
+
+> c) The user’s name must be displayed if they are logged in
+
+4) There should be a minimum of 2 categories and 5 products in each category
+> a) The products should be able to be dynamically displayed on the home page
+
+5) The users’ passwords must be hashed for security purposes
+> a) Don’t have to worry about this as this is done by the DBMS
+
+
+### GitHub: (Yoshailen, Hewitt) ###
+• No tasks here are related to the user stories, this role is solely used for software configuration management, which is a requirement of each sprint.
+
+
+
+### Testing: (Dylan, Liam, Yoshailen): ###
+• No tasks here are related to the user stories, this role is solely used to test the software and ensure that it is reliable, which is a requirement of each sprint
+
+## Completion ##
+
+The following is the list of all the tasks that the members of each group accomplished, including the tasks that are not related to user stories:
+
+### Admin ###
+* Nelson
+
+* Duran
+1. Created the wiki
+2. Uploaded and created the System Architecture to the wiki. Used Nelson’s description for the logical and development views as a basis and created and 
+  finished the rest of the wiki
+3. Created and organized the Trello board and the Discord Server
+4. Will compile all the scrum meetings with Nelson
+5. Uploaded and created the Requirements Analysis document based on the meeting with the product owner and tasks that individual teams set up
+
+
+### Back-End ###
+* Michael
+
+* Dylan
+
+* Ama
+
+* Yoshailen
+
+* Hewitt
+
+
+
+### Database ###
+* Liam
+
+
+* Duran
+1. Created and tested all code (including setting up procedures for the connection to the database, as well as the authentication system) on a dummy database 
+   to check that the code will work successfully (User stories 1-4)
+2. Created a file full of Firebase functionality to ensure a separation of concern with members working in the back-end
+3. Added the security rules for the actual database
+4. Added image references to the actual database’s products
+5. Met with Liam to help iron bugs with the code I made, which was not working on the actual database that he designed
+
+
+### Front-End ###
+* Michael
+
+* Ama
+
+* Hewitt
+
+* Nelson
+
+
+### GitHub ###
+* Yoshailen
+
+* Hewitt
+
+
+###  Testing ###
+* Dylan
+
+* Liam
+
+* Yoshailen
