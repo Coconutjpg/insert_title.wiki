@@ -1,0 +1,132 @@
+Welcome to the Coconut.jpg wiki!
+
+For the current period, the customer has asked us to build an online marketplace, more specifically, a shopping website.
+
+This wiki will give a current description of the product at the time, as well as a high-level outline of the software architecture and design.
+
+# **Software Architecture** #
+
+## High-level Outline ##
+
+The architecture for our system to be was decided early into the design process. We decided upon a 3-tier client-server with closed layers architectural style. This made the most sense, as it fits with the business rules; given requirements and allows us to easily make changes to the individual components later on in the development cycles of future sprints if need be. Some more precise reasons why we picked this architectural style include:
+
+1. We had an idea of what server we would be using for the software to be and knew that it would provide greater scalability; security and maintenance.
+
+2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution thus reducing the number of people allocated to a larger overall task which reduces confusion and communication problems between members.
+
+3. It will be easier to maintain; upgrade and test due to separate layers.
+
+4. There are a few layers that reduce the complexity and reduce the chances of the system drifting into a monolithic system.
+
+5. As the layers are closed, a significant amount of processing must be done at each layer which prevents the formation of an architectural sinkhole.
+
+
+Our 3-Tier Client-Server Architectural Style can be described as follows:
+
+1. Presentation layer: This will be used to handle the user interface and will be rendered on the user’s browser. The languages that will be used to accomplish this task are: CSS; HTML and React.
+
+2. Application layer: This will be used to handle the logic of the system and will be run in scripts on the clients' browser to handle the requests. 
+The language that would be used to accomplish this task is JavaScript and would make a lot of use of the Node.js package for JavaScript.
+
+3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database.
+
+Our reason for making these choices can be simplified as follows:
+> The reasonings behind using HTML; CSS; JavaScript and Node.js are:
+ 1. They are the given standard for software that will provide services that the client wants. The client requires service-providing software, thus as a compromise, we decided to use software that would be able to run on the majority of the customer’s target audiences’ devices.
+
+ 2. There are enough resources online for free that will allow us to learn at a fast pace.
+
+3. Provide all tools that we need to accomplish our tasks.
+
+4. CSS will allow us to use the same style throughout the product thus reducing workload and will make the site more aesthetically pleasing.
+
+5. JavaScript will allow us to make static web pages dynamic by being able to incorporate user interaction.
+
+6. React will allow us to compile multiple JavaScript files into one, thus allowing us to use methods from different scripts without having to redefine those methods.
+
+> The reasonings why we chose to use Firebase’s Firestore database include:
+
+1. It’s a NoSQL database thus we can store unstructured data and handle high volumes of data.
+
+2. The documentation related to it is informative and always up-to-date.
+
+3. Can specify the desired location for a server.
+
+4. Has hosting functionalities.
+
+5. Provides additional functionalities that remove a lot of work on the application layer (i.e., user authentication and tracking).
+
+6. Run by Google, thus we can incorporate a common platform into the app and can use their analytic system.
+
+
+***
+## **4+1 Architectural View Style** ##
+
+For this sprint, we will give a brief description of all the views of the current architecture concerning this sprint.
+
+
+### Logical View ###
+
+This view is concerning what a user will be able to experience when dealing with the software product. The following aspects of the system will be available to the user:
+When the user is directed to the website, the page that they land on is the home/landing page. This will present a carousel of products as well as all current products in the database (as per the user story only 10 products were required to be in the database at the end of this sprint).  There will also be options to sort and filter the products based on predetermined characteristics.
+The user is presented with hyperlinks that will take them to pages that will allow them to log in and register.
+When a user registers, they need to enter the following details:
+1. First name
+2. Last name
+3. Date of Birth
+4. Email Address
+5. Cellphone Number
+6. Password
+7. Repeated Password (validation)
+Should their registration be successful, they are directed back to the home page where their name will be displayed letting them know that they are logged in.
+
+If the user decides to log in, they are required to enter the email address and the password of their account. In the case that this is correct, they are directed back to the home page where their name will be displayed letting them know that they are logged in.
+In the case that the user wants to log out, they can click the hyperlink that will sign them out, and their name will disappear, letting them know that they have successfully logged out.
+
+### Development View ###
+
+This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into components. The system is divided into the following components based on the 3-tier client-server architecture:
+The user interface contains anything that the user can interact with. In this sprint, it is very much limited, but the following sub-components are within this user interface:
+1. Filtering and sorting the products
+2. Moving the carousel to display subsequent items
+3. Logging into the software
+4. Registering as a user
+5. Signing out
+
+To do all of these things, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer. These subcomponents will be the code itself that will allow the aforementioned functions to be met.
+To keep track of all the changes in the data, a database was needed. The database itself is a component that will provide an interface to all the subcomponents within the application layer component.
+It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture.
+
+### Process View ###
+
+This view is mainly(and designed to be) used by system integrators for them to know the workflow and the interactions present within the system to be. Some things that the integrators can expect to occur are the following:
+The database is in a state of always listening, this means that it will be active throughout the entire use of the system, even when no user is using the product. The database will then get requests from the backend when the backend is prompted to retrieve a file from the database based on user input in the front end. Some examples of these inputs are:
+1. User logging in
+2. User registering
+3. User logging out
+4. User filtering products
+
+In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
+1. User auth token is returned if they signed in with a viable account
+2. User auth token is returned if their registration is successful
+3. A null auth token is returned by the database to let the back-end know that the user has signed out.
+4. An array of the products is returned to the back-end based on the query passed to the database.
+
+As the current system is very barebones, the workflow of the system is quite simple, in the fact that each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory.
+
+### Physical View ###
+
+This view is to be used by the system manager and is used to describe the physical distribution and connection of components of the product.
+For the current sprint, the majority of the physical aspects of the system will be run on the users' devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React will be run from this browser. 
+The clients' browser will then generate artifacts which it will send to the Firebase Firestore Database that we have set up to be located in Western Europe as it is the closest server to the majority of the client's target audience. 
+The Firestore Database itself is a distributed database and thus the files are stored at multiple locations to preserve data security. However, when interfacing with the database, all the servers act as a single server which helps with a layer of abstraction. The database will then receive artifacts from the clients' browser and return artifacts to the client back if it is necessary.
+
+### Scenarios ###
+
+The scenarios for this sprint are identical to the logical view, but just to summarise; in the current sprint, the user can accomplish the following tasks:
+1. Login
+2. Register
+3. Log out
+4. View the products
+5. Filter and sort the products
+6. View all items in the carousel 
