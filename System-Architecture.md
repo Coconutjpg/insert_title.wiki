@@ -12,11 +12,11 @@ The architecture for our system to be was decided early into the design process.
 
 1. We had an idea of what server we would be using for the software to be and knew that it would provide greater scalability; security and maintenance.
 
-2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution thus reducing the number of people allocated to a larger overall task which reduces confusion and communication problems between members.
+2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution. This reduces the number of people allocated to a larger overall task and thus reduces confusion and communication problems between members.
 
 3. It will be easier to maintain; upgrade and test due to separate layers.
 
-4. There are a few layers that reduce the complexity and reduce the chances of the system drifting into a monolithic system.
+4. There are a few layers. This reduces the complexity and reduces the chances of the system drifting into a monolithic system.
 
 5. As the layers are closed, a significant amount of processing must be done at each layer which prevents the formation of an architectural sinkhole.
 
