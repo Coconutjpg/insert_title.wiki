@@ -117,7 +117,7 @@ As the current system is very barebones, the workflow of the system is quite sim
 ### Physical View ###
 
 This view is to be used by the system manager and is used to describe the physical distribution and connection of components of the product.
-For the current sprint, the majority of the physical aspects of the system will be run on the users' devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React will be run from this browser. 
+For the current sprint and all future sprints, the website itself will be hosted by Firebase's hosting functionality and the users will be able to access the website through their compatible devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React will be run from this browser. 
 The clients' browser will then generate artifacts which it will send to the Firebase Firestore Database that we have set up to be located in Western Europe as it is the closest server to the majority of the client's target audience. 
 The Firestore Database itself is a distributed database and thus the files are stored at multiple locations to preserve data security. However, when interfacing with the database, all the servers act as a single server which helps with a layer of abstraction. The database will then receive artifacts from the clients' browser and return artifacts to the client back if it is necessary.
 
