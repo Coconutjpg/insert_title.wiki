@@ -188,6 +188,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ###  Testing ###
 * Dylan
+1. Created tests for validation class
 
 * Liam
 
