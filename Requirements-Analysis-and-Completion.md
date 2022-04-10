@@ -147,9 +147,9 @@ The following is the list of all the tasks that the members of each group accomp
 ### Back-End ###
 * Michael
 
-* Dylan
-
 * Ama
+-created a backend login file to take information from the user and connect to the database
+-added password length check for validation class
 
 * Yoshailen
 
@@ -175,8 +175,6 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Front-End ###
 * Michael
-
-* Ama
 
 * Hewitt
 
