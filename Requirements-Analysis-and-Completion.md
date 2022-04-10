@@ -159,7 +159,10 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Database ###
 * Liam
-
+1. Created team google account so team can have access to firebase project
+2. Created database structure (how collections and documents are formatted)
+3. Added all products (images in cloud storage) and categories with the help of Duran
+4. Worked on implementing functions created by Duran in the main project, such that all functions can be imported into other Javascript files for backend use
 
 * Duran
 1. Created and tested all code (including setting up procedures for the connection to the database, as well as the authentication system) on a dummy database 
