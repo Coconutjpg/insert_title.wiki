@@ -1,6 +1,6 @@
-# **Requirements Analysis and Completion** #
+# **Requirements Analysis, Specification and Completion** #
 
-## Requirements Analysis ##
+## Requirements Analysis and Specification ##
 
 Requirements need to be documented; traceable; actionable and testable. Due to the nature of sprint 1, which served as an intro to the Scrum-Agile methodology, the acceptance tests will be done in future sprints. Thus, for now, we will focus on the requirements being traceable and actionable, as by default this serves as documentation.
 The following 5 user stories were given by the customer for this sprint:
