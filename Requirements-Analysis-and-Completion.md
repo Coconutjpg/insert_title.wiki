@@ -152,7 +152,8 @@ The following is the list of all the tasks that the members of each group accomp
 -added password length check for validation class
 
 * Yoshailen
-
+- worked on registration.js that handles registering the user
+- worked on validation.js that contains functions that are used to validate user input
 * Hewitt
 
 
@@ -183,7 +184,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### GitHub ###
 * Yoshailen
-
+- Made a release of the project
 * Hewitt
 
 
@@ -197,4 +198,3 @@ The following is the list of all the tasks that the members of each group accomp
 3. Added some dummy tests as examples
 4. Worked on ensuring jest library can test react projects 
 
-* Yoshailen
