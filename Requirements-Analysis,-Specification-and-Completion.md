@@ -12,11 +12,17 @@ The following 5 user stories were given by the customer for this sprint:
 
 In the sprint planning, we decided to split the project into several categories, with each member of the team choosing which category they would like to be a part of. The list of the categories and the corresponding members (in numerical order of student number) is as follows:
 •	Admin: Nelson Okafor (2323965); Duran Reddy (2353785)
+
 •	Back-end: Michael Coker (2277795); Dylan Tjabring (2302997); Ama Commey (2312836); Yoshailen Michael (2338894); Hewitt Nyambalo (2362907)
+
 •	Database: Liam Carstens (2304903); Duran Reddy (2353785)
+
 •	Front-End: Michael Coker (2277795); Ama Commey (2312836); Hewitt Nyambalo (2362907); Nelson Okafor (2323965)
+
 •	GitHub: Yoshailen Michael (2338894); Hewitt Nyambalo (2362907)
-•	Testing: Dylan Tjabring (2302997); Liam Carstens (2304903); Yoshailen Michael (2338894); 
+
+•	Testing: Dylan Tjabring (2302997); Liam Carstens (2304903); Yoshailen Michael (2338894) 
+
 It should also be noted that Ama and Dylan only joined the Front-end and Testing teams later on in the cycle as there was assistance required there.
 
 We decided to divide the requirements into tasks based on what each team would need to do to accomplish said tasks. All these tasks were individually considered and made by each team respectively on the day of the first meeting with the client (21/03/2022). The following represents how each team split up the tasks that they created based on the relevant user story.
