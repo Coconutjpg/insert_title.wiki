@@ -148,13 +148,13 @@ The following is the list of all the tasks that the members of each group accomp
 * Michael
 
 * Ama
--created a backend login file to take information from the user and connect to the database
-
--added password length check for validation class
+1. created a backend login file to take information from the user and connect to the database
+2. added password length check for validation class
 
 * Yoshailen
-- worked on registration.js that handles registering the user
-- worked on validation.js that contains functions that are used to validate user input
+1. worked on registration.js that handles registering the user
+2. worked on validation.js that contains functions that are used to validate user input
+
 * Hewitt
 
 
@@ -185,7 +185,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### GitHub ###
 * Yoshailen
-- Made a release of the project
+1. Made a release of the project
+
 * Hewitt
 
 
