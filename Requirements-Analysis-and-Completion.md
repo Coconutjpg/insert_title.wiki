@@ -149,6 +149,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Ama
 -created a backend login file to take information from the user and connect to the database
+
 -added password length check for validation class
 
 * Yoshailen
