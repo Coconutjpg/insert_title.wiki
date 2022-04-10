@@ -136,7 +136,6 @@ The following is the list of all the tasks that the members of each group accomp
 * Nelson
 1. Compiled all the minutes and updates for the daily activities completed by teammates.
 2. Designed a template write-up for the Logical and development views.
-3. Designed the Login Page of the website with help from Hewitt.
 
 * Duran
 1. Created the wiki
@@ -184,6 +183,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Hewitt
 
 * Nelson
+1. Designed the Login Page of the website with help from Hewitt.
 
 
 ### GitHub ###
