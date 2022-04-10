@@ -191,5 +191,9 @@ The following is the list of all the tasks that the members of each group accomp
 1. Created tests for validation class
 
 * Liam
+1. Worked on getting CircleCI and CodeCov to configure correctly(still to be added to main branch)
+2. Installed necessary libraries to package to ensure tests run
+3. Added some dummy tests as examples
+4. Worked on ensuring jest library can test react projects 
 
 * Yoshailen
