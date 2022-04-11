@@ -164,6 +164,9 @@ The following is the list of all the tasks that the members of each group accomp
 2. worked on validation.js that contains functions that are used to validate user input
 
 * Hewitt
+1. Worked on getting Card (Item) details from the database including images
+2. Linked Login and Registration to the back-end functions
+3. Facilitated management of the user changes
 
 
 
@@ -189,6 +192,9 @@ The following is the list of all the tasks that the members of each group accomp
 2. Designed Navbar
 
 * Hewitt
+1. Designed the Registration Page
+2. Designed the Card Class based on Michael's concept project
+3. Added greeting to the NavBar
 
 * Nelson
 1. Designed the Login Page of the website with help from Hewitt.
@@ -199,6 +205,8 @@ The following is the list of all the tasks that the members of each group accomp
 1. Made a release of the project
 
 * Hewitt
+1. Set up the project for others to add
+2. Handled merging and pull requests that couldn't be done automatically
 
 
 ###  Testing ###
