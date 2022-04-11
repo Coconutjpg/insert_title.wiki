@@ -185,6 +185,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Front-End ###
 * Michael
+1. Designed Home Page
+2. Designed Navbar
 
 * Hewitt
 
