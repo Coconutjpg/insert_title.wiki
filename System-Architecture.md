@@ -132,12 +132,13 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 5. Filter and sort the products
 6. View all items in the carousel 
 
-# UML Diagrams #
+## UML Diagrams ##
 
 ***
 
-## Logical View ##
-### Class Diagrams ### 
+### Logical View ###
+
+Class Diagrams
 
 database_functions:
 
@@ -163,7 +164,7 @@ validation
 
 ![validation_class_diagram](https://user-images.githubusercontent.com/92608156/166521428-6cfa4068-d170-4984-bb45-ff638643a78b.png)
 
-### State Diagrams: ###
+State Diagrams:
 
 database_functions:
 
@@ -191,17 +192,17 @@ validation
 
 ***
 
-## Development View ##
+### Development View ###
 
-### Component Diagram ###
+Component Diagram
 
 ![component_diagram](https://user-images.githubusercontent.com/92608156/166524658-3060ed20-08e1-464a-b3e4-ed810f8bbb94.PNG)
 
 
 ***
 
-## Physical View ##
+### Physical View ###
 
-### Deployment Diagram ###
+Deployment Diagram
 
 ![deployment_diagram](https://user-images.githubusercontent.com/92608156/166524787-fe6c7c08-79d1-4df4-83a6-138edc3b909d.PNG)
