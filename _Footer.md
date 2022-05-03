@@ -1,0 +1,6 @@
+![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/166521399-87d166f6-c0e2-437f-85f4-c216c8ab31b3.png)
+![hashing_class_diagram](https://user-images.githubusercontent.com/92608156/166521410-d48c37d3-0997-422a-a3de-bebea8622bfd.png)
+![loginUtils_class_diagram](https://user-images.githubusercontent.com/92608156/166521414-77d250f8-c40b-4ac0-a8e6-53705270f209.png)
+![registration_class_diagram](https://user-images.githubusercontent.com/92608156/166521421-9eeea477-5d9d-4ed6-84e9-2755cbd8ed0a.png)
+![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/166521425-1912da57-9fb2-4fb9-bd5c-15bc9e5dd2de.png)
+![validation_class_diagram](https://user-images.githubusercontent.com/92608156/166521428-6cfa4068-d170-4984-bb45-ff638643a78b.png)
