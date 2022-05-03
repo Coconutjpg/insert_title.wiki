@@ -80,9 +80,6 @@ When a user registers, they need to enter the following details:
 7. Repeated Password (validation)
 Should their registration be successful, they are directed back to the home page where their name will be displayed letting them know that they are logged in.
 
-The class diagrams can be seen here:
-![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/166521242-11cbdc9b-5b25-4f8d-9970-278aba4b829c.png)
-
 
 If the user decides to log in, they are required to enter the email address and the password of their account. In the case that this is correct, they are directed back to the home page where their name will be displayed letting them know that they are logged in.
 In the case that the user wants to log out, they can click the hyperlink that will sign them out, and their name will disappear, letting them know that they have successfully logged out.
