@@ -1,5 +1,5 @@
 ## Logical View ##
-###Class diagrams:###
+### Class Diagrams ### 
 
 database_fucntions:
 ![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/166521399-87d166f6-c0e2-437f-85f4-c216c8ab31b3.png)
