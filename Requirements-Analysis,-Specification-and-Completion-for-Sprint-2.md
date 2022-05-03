@@ -220,7 +220,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Duran
 1. Added _Requirements Analysis, Specification and Completion for Sprint 2_
-2. Created Logical;Development and Deployment Views
+2. Created Logical; Development and Physical view diagrams
 3. Will compile all the daily scrum meetings with Nelson
 4. Created the proof of scrum meetings document
 
