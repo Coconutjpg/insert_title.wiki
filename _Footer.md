@@ -19,23 +19,30 @@ userDetails
 validation
 ![validation_class_diagram](https://user-images.githubusercontent.com/92608156/166521428-6cfa4068-d170-4984-bb45-ff638643a78b.png)
 
-State Diagrams:
+### State Diagrams: ###
+
 database_fucntions:
+
 ![database_functions_state_diagram](https://user-images.githubusercontent.com/92608156/166523035-1f3aa943-7dfc-4c1d-9682-8f1d6a3f60ea.PNG)
 
 hashing:
+
 ![hashing_state_diagram](https://user-images.githubusercontent.com/92608156/166523041-9442d367-824a-48cd-9d17-5e2eb063ab9f.PNG)
 
 loginUtils
+
 ![loginUtils_state_diagram](https://user-images.githubusercontent.com/92608156/166523043-447d8395-b2b4-476d-a58b-8148bc682427.PNG)
 
 registration
+
 ![registration_state_diagram](https://user-images.githubusercontent.com/92608156/166523048-8f0a277d-9a80-4338-a553-752b3f1b090e.PNG)
 
 userDetails
+
 ![userDetails_state_diagram](https://user-images.githubusercontent.com/92608156/166523051-2e17d93d-9bf9-46c7-bfd3-b0c6b3171a18.PNG)
 
 validation
+
 ![validation_state_diagram](https://user-images.githubusercontent.com/92608156/166523056-53378bed-608e-4206-846d-e8a87daade78.PNG)
 
 ***
