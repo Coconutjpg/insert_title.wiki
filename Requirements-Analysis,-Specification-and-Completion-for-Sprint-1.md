@@ -37,6 +37,7 @@ We decided to divide the requirements into tasks based on what each team would n
 ### Back-End: (Michael, Dylan, Ama, Yoshailen, Hewitt) ###
 
 Requirement 1: A registered user must be able to log in
+
 > 1. User Stories:
 > > 1.1 As a user, if I have an account I must be able to login in order to purchase products
 
@@ -51,6 +52,7 @@ Requirement 1: A registered user must be able to log in
 > > 3.1 Given that I am a registered user, when I attempt to log in with the correct details then my account should be signed in (US: 1.1)
 
 Requirement 2: A new user must be able to register
+
 > 1. User Stories:
 > > 1.1 As a potential user, I should be able to register in order to make an account in order to make purchases
 
@@ -87,72 +89,123 @@ Requirement 3: There should be a landing/home screen
 > > 3.2 Given that I am on the home page when I look somewhere on the page, then I shall be able to see all products (US: 1.2)
 
 
-4) There should be a minimum of 2 categories with 5 products in each
-> a) Display the products in the right categories
+Requirement 4: There should be a minimum of 2 categories with 5 products in each (non-functional requirement thus no user stories)
 
-> b) The filtering/sorting system must work
+> 1. Tasks:
+> > 1.1 Display the products in the right categories
 
-> c) Products must be able to be dynamically added
+> > 1.2 The filtering/sorting system must work
 
-5) The users’ passwords must be hashed for security purposes
-> a) Don’t have to worry about this as this is done by the DBMS
+> > 1.3 Products must be able to be dynamically added
 
+> 2. User Acceptance Tasks:
+> > 2.1 Given that I am viewing the products when I choose to view products of a certain category then the correct products are displayed (T: 1.1)
 
+> > 2.2 Given that I am viewing the products when I choose to sort/filter the products then the correct order of products must be used (T: 1.2)
+
+> > 2.3 Given that I am responsible for adding products when I try to add a product, I can do it dynamically by adding it to the database (T: 1.3)
 
 ### Database: (Liam, Duran) ###
-1) A registered user must be able to log in
-> a) Using the entered email and password, pass the correct auth token to the back-end if the details match; if the details don’t match pass an error 
-     back
+Requirement 1: A registered user must be able to log in
 
-2) A new user must be able to register
-> a) Create a new user with the given data (first name; last name; email; password; date of birth; mobile number), if the entered email address does not 
-     have an account already
+> 1. User Stories:
+> > 1.1 As a user, if I have an account I must be able to login in order to purchase products
 
-> b) Create a document for that user in the User Collection
+> 2. Tasks:
+> > 2.1 Using the entered email and password, pass the correct auth token to the back-end if the details match; if the details don’t match pass an error back (US: 1.1)
 
-3) There should be a landing/home screen
-> a) All the products should be able to be returned to the backend when the respective function is called
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a registered user, when I attempt to log in with the correct details then my account should be signed in (US: 1.1)
 
-> b) The correct products are returned when given a specific query
 
-4) There should be a minimum of 2 categories and 5 products in each category
-> a) Create the collection for categories with the respective category documents
+Requirement 2: A new user must be able to register
 
-> b) Create a collection of products with the products having a reference to the category that they belong to
+> 1. User Stories:
+> > 1.1 As a potential user, I should be able to register in order to make an account in order to make purchases
 
-5) The users’ passwords must be hashed for security purposes
-> a) Set up Firebase's authentication system
+> 2. Tasks:
+> > 2.1 Create a new user with the given data (first name; last name; email; password; date of birth; mobile number) if the entered email address does not have an account already (US: 1.1)
+
+> > 2.2 Create a document for that user in the User Collection (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a new user when I attempt to register with the valid details then my account should be created in the database
+(US: 1.1)
+
+
+Requirement 4: There should be a minimum of 2 categories with 5 products in each (non-functional requirement thus no user stories)
+
+> 1. Tasks:
+> > 1.1 Create the collection for categories with the respective category documents
+
+> > 1.2 Create a collection of products with the products having a reference to the category that they belong to
+
+> 2. User Acceptance Tasks:
+> > 2.1 Check that all the products are correctly made (T: 1.1)
+
+Requirement 5: The users’ passwords must be hashed for security purposes (non-functional requirement thus no user stories)
+
+> 1. Tasks:
+> > 1.1 Set up Firebase's authentication system
+
+> 2. User Acceptance Tasks:
+> > 2.1 Make sure users are created here when registering as well (T: 1.1)
 
 
 
 ### Front-End: (Michael, Ama, Hewitt, Nelson) ###
-1) A registered user must be able to log in
-> a) There must be email and password elements for the users to insert their details
 
-> b) There must be a button to login 
+Requirement 1: A registered user must be able to log in
 
-> c) There must be hyperlinks to the registration and home pages
+> 1. User Stories:
+> > 1.1 As a user, if I have an account I must be able to login in order to purchase products
 
-2) A new user must be able to register
-> a) The following elements must be added so that the user can enter their details: first name; last name; email; password; confirm password; date of 
-     birth; mobile number
+> 2. Tasks:
+> > 2.1 There must be email and password elements for the users to insert their details (US: 1.1)
 
-> b) There must be a button to register
+> > 2.2 There must be a button to log in (US: 1.1)
 
-> c) There must be hyperlinks to the login and home pages
+> > 2.3 There must be hyperlinks to the registration and home pages (US: 1.1)
 
-3) There should be a landing/home screen
-> a) There must be hyperlinks to the login and registration pages
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a registered user, when I attempt to log in with the correct details then my account should be signed in (US: 1.1)
 
-> b) The products must be able to be shown on the home screen
 
-> c) The user’s name must be displayed if they are logged in
+Requirement 2: A new user must be able to register
 
-4) There should be a minimum of 2 categories and 5 products in each category
-> a) The products should be able to be dynamically displayed on the home page
+> 1. User Stories:
+> > 1.1 As a potential user, I should be able to register in order to make an account in order to make purchases
 
-5) The users’ passwords must be hashed for security purposes
-> a) Don’t have to worry about this as this is done by the DBMS
+> 2. Tasks:
+> > 2.1 The following elements must be added so that the user can enter their details: first name; last name; email; password; confirm password; date of birth; mobile number (US: 1.1)
+
+> > 2.2 There must be a button to register (US: 1.1)
+
+> > 2.3 There must be hyperlinks to the login and home pages (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a new user when I attempt to register with the valid details then my account should be created (US: 1.1)
+
+Requirement 3: There should be a landing/home screen
+
+> 1. User Stories:
+> > 1.1 Given that I am a user when I attempt to access the site I will be taken to the home page as this will serve as the hub for the website
+
+> > 1.2 Given that I am on the home page, then all products should be displayed in order to show what is able to be purchased
+
+> 2. Tasks:
+
+> > 2.1 There must be a button/hyperlink to the registration page and login page (US: 1.1)
+
+> > 2.2 Show the user’s name so that they know that they are logged in (US: 1.1)
+
+> > 2.3 All the products must be shown (US: 1.2)
+
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am accessing the site when I go to the main domain for the site then I shall be greeted with the home page (US: 1.1)
+
+> > 3.2 Given that I am on the home page when I look somewhere on the page, then I shall be able to see all products (US: 1.2)
 
 
 ### GitHub: (Yoshailen, Hewitt) ###
