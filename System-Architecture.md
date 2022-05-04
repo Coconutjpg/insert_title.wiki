@@ -68,7 +68,18 @@ For this sprint, we will give a brief description of all the views of the curren
 ### Logical View ###
 
 This view is concerning what a user will be able to experience when dealing with the software product. The following aspects of the system will be available to the user:
-When the user is directed to the website, the page that they land on is the home/landing page. This will present a carousel of products as well as all current products in the database (as per the user story only 10 products were required to be in the database at the end of this sprint).  There will also be options to sort and filter the products based on predetermined characteristics.
+When the user is directed to the website, the page that they land on is the home/landing page. This will present a carousel of products as well as all current products in the database. There will also be options to sort and filter the products based on predetermined characteristics. 
+
+If the user clicks on a product then they will be taken to a page that is used to display the product's details. These include:
+1. Name
+2. Brand
+3. Quantity
+4. Images
+5. Ratings
+6. Cost
+7. Description
+8. Category
+
 The user is presented with hyperlinks that will take them to pages that will allow them to log in and register.
 When a user registers, they need to enter the following details:
 1. First name
@@ -89,10 +100,12 @@ In the case that the user wants to log out, they can click the hyperlink that wi
 This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into components. The system is divided into the following components based on the 3-tier client-server architecture:
 The user interface contains anything that the user can interact with. In this sprint, it is very much limited, but the following sub-components are within this user interface:
 1. Filtering and sorting the products
-2. Moving the carousel to display subsequent items
+2. Viewing the details of each individual product
 3. Logging into the software
 4. Registering as a user
 5. Signing out
+6. Adding products to the user's cart
+7. Increasing the number of credits the user's account has
 
 To do all of these things, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer. These subcomponents will be the code itself that will allow the aforementioned functions to be met.
 To keep track of all the changes in the data, a database was needed. The database itself is a component that will provide an interface to all the subcomponents within the application layer component.
@@ -106,14 +119,17 @@ The database is in a state of always listening, this means that it will be activ
 2. User registering
 3. User logging out
 4. User filtering products
+5. User adding items to their cart
+6. User clicking products
 
 In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
 1. User auth token is returned if they signed in with a viable account
 2. User auth token is returned if their registration is successful
 3. A null auth token is returned by the database to let the back-end know that the user has signed out.
 4. An array of the products is returned to the back-end based on the query passed to the database.
+5. A success indicator is given in the event that a document is updated on the database, for example, user adding credits to their account
 
-As the current system is very barebones, the workflow of the system is quite simple, in the fact that each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory.
+As the current system is very barebones, the workflow of the system is quite simple, in the fact that each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory. This process was used to modularise the code as it would decrease the complexity and remove dependencies.
 
 ### Physical View ###
 
@@ -130,7 +146,9 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 3. Log out
 4. View the products
 5. Filter and sort the products
-6. View all items in the carousel 
+6. View individual product
+7. View the user's shopping cart
+8. Add an item to the user's cart
 
 ## UML Diagrams ##
 
