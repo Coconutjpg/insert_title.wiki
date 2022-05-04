@@ -3,7 +3,7 @@
 ## Requirements Analysis and Specification ##
 
 Requirements need to be documented; traceable; actionable and testable. Due to the nature of sprint 1, which served as an intro to the Scrum-Agile methodology, the acceptance tests will be done in future sprints. Thus, for now, we will focus on the requirements being traceable and actionable, as by default this serves as documentation.
-The following 5 user stories were given by the customer for this sprint:
+The following 5 requirements were given by the customer for this sprint:
 1.	A registered user must be able to log in
 2.	A new user must be able to register
 3.	There should be a landing/home screen
@@ -35,28 +35,57 @@ We decided to divide the requirements into tasks based on what each team would n
 
 
 ### Back-End: (Michael, Dylan, Ama, Yoshailen, Hewitt) ###
-1) A registered user must be able to log in
-> a) Must get the user’s entered an email address and password
 
-> b) There must be a button/hyperlink to the registration page and home page
+Requirement 1: A registered user must be able to log in
+> 1. User Stories:
+> > 1.1 As a user, if I have an account I must be able to login in order to purchase products
 
-> c) Must return the user to the home page when they successfully log in
+> 2. Tasks:
+> > 2.1 Must get the user’s entered an email address and password (US: 1.1)
 
-2) A new user must be able to register
-> a) Must get the relevant details entered by the user (first name; last name; email; password; confirm password; date of birth; mobile number)
+> > 2.2 There must be a button/hyperlink to the login page and home page (US: 1.1)
 
-> b) There must be a button/hyperlink to the login page and home page
+> > 2.3 Must return the user to the home page when they successfully log in (US: 1.1)
 
-> c) Add validation tests for the entered names, password, and date of birth (no need to email as the front end covers it)
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a registered user, when I attempt to log in with the correct details then my account should be signed in (US: 1.1)
 
-3) There should be a landing/home screen
-> a) There must be a button/hyperlink to the registration page and login page
+Requirement 2: A new user must be able to register
+> 1. User Stories:
+> > 1.1 As a potential user, I should be able to register in order to make an account in order to make purchases
 
-> b) All the products must be shown
+> 2. Tasks:
+> > 2.1 Must get the relevant details entered by the user (first name; last name; email; password; confirm password; date of birth; mobile number) (US: 1.1)
 
-> c) Must be able to sort/filter the products shown
+> > 2.2 There must be a button/hyperlink to the registration page and home page (US: 1.1)
 
-> d) Show the user’s name so that they know that they are logged in
+> > 2.3 Add validation tests for the entered names, password, and date of birth (no need to email as the front end covers it) (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a new user when I attempt to register with the valid details then my account should be created (US: 1.1)
+
+Requirement 3: There should be a landing/home screen
+
+> 1. User Stories:
+> > 1.1 Given that I am a user when I attempt to access the site I will be taken to the home page as this will serve as the hub for the website
+
+> > 1.2 Given that I am on the home page, then all products should be displayed in order to show what is able to be purchased
+
+> 2. Tasks:
+
+> > 2.1 There must be a button/hyperlink to the registration page and login page (US: 1.1)
+
+> > 2.2 Show the user’s name so that they know that they are logged in (US: 1.1)
+
+> > 2.3 All the products must be shown (US: 1.2)
+
+> > 2.4 Must be able to sort/filter the products shown (US: 1.2)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am accessing the site when I go to the main domain for the site then I shall be greeted with the home page (US: 1.1)
+
+> > 3.2 Given that I am on the home page when I look somewhere on the page, then I shall be able to see all products (US: 1.2)
+
 
 4) There should be a minimum of 2 categories with 5 products in each
 > a) Display the products in the right categories
