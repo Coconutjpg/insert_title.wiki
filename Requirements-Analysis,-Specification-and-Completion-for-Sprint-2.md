@@ -231,6 +231,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Back-End ###
 * Michael
+1. Set up an SMTP server
 
 * Ama
 
@@ -251,6 +252,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Front-End ###
 * Michael
+1. Implemented registration notification via email 
 
 * Hewitt
 
