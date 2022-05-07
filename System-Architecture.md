@@ -224,3 +224,11 @@ Component Diagram
 Deployment Diagram
 
 ![deployment_diagram](https://user-images.githubusercontent.com/92608156/166524787-fe6c7c08-79d1-4df4-83a6-138edc3b909d.PNG)
+
+### Scenarios ###
+
+Use Case Diagram
+
+![usecase](https://user-images.githubusercontent.com/91213551/167256022-547deb4b-e54b-42d1-81c3-45f156e93af4.png)
+
+
