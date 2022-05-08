@@ -221,6 +221,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Admin ###
 * Nelson
+1. compiled daily scrum meetings with Duran
+2. Designed the Use Case Diagram of the system
 
 * Duran
 1. Added _Requirements Analysis, Specification, and Completion for Sprint 2_
@@ -257,6 +259,8 @@ The following is the list of all the tasks that the members of each group accomp
 * Hewitt
 
 * Nelson
+1. Improved the UI design and styling
+2. Improve color scheme.
 
 
 ### GitHub ###
