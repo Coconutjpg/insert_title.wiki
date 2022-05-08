@@ -247,6 +247,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Database ###
 * Liam
+1. Edited the structure and format of the database
+2. Updated images on firebase storage
 
 * Duran
 1. Aided Liam in editing the existing documents into a format that is more in line with this sprint
@@ -276,5 +278,8 @@ The following is the list of all the tasks that the members of each group accomp
 1. Started tests for manual password hashing
 
 * Liam
+1. Made test suite for loginUtils file
+2. worked on firebase_functions test
+3. fixed circleCI and CodeCov to generate coverage correctly
 
 * Yoshailen
