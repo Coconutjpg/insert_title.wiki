@@ -239,6 +239,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Yoshailen
 
+* Dylan
+1. Manual password hashing
 
 * Hewitt
 
@@ -270,7 +272,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 
 ###  Testing ###
-* Dylan
+* Dylan 
+1. Started tests for manual password hashing
 
 * Liam
 
