@@ -238,7 +238,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Ama
 
 * Yoshailen
-
+1. Added toast messages
 * Dylan
 1. Manual password hashing
 
@@ -269,7 +269,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### GitHub ###
 * Yoshailen
-
+1. Made a sprint 2 release
 * Hewitt
 
 
@@ -283,3 +283,4 @@ The following is the list of all the tasks that the members of each group accomp
 3. fixed circleCI and CodeCov to generate coverage correctly
 
 * Yoshailen
+1. Helped fix circleCI whenever it broke
