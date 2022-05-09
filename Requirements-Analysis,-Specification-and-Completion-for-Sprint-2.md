@@ -243,7 +243,8 @@ The following is the list of all the tasks that the members of each group accomp
 1. Manual password hashing
 
 * Hewitt
-
+1. Store item clicks
+2. Functionality to display similar items
 
 ### Database ###
 * Liam
@@ -260,6 +261,8 @@ The following is the list of all the tasks that the members of each group accomp
 1. Implemented registration notification via email 
 
 * Hewitt
+1. Created the Item page
+2. Created the Cart page
 
 * Nelson
 1. Improved the UI design and styling
