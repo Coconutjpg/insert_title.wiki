@@ -273,6 +273,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Yoshailen
 1. Made a sprint 2 release
 * Hewitt
+1. General Management
 
 
 ###  Testing ###
