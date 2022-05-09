@@ -251,9 +251,8 @@ The following is the list of all the tasks that the members of each group accomp
 2. Updated images on firebase storage
 
 * Duran
-1. Aided Liam in editing the existing documents into a format that is more in line with this sprint
-2. Created all code that would be needed to implement the changes on the database side for this sprint
-3. Edited prior code to reduce the time complexity
+1. Created all code that would be needed to implement the changes on the database side for this sprint
+2. Edited prior code to reduce the time complexity
 
 
 ### Front-End ###
@@ -279,7 +278,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Liam
 1. Made test suite for loginUtils file
-2. worked on firebase_functions test
+2. worked on the firebase_functions test
 3. fixed circleCI and CodeCov to generate coverage correctly
 
 * Yoshailen
