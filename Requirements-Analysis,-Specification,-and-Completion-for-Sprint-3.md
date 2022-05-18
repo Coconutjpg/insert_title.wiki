@@ -2,14 +2,14 @@
 
 ## Requirements Analysis and Specification ##
 
-Requirements need to be documented; traceable; actionable and testable. In sprint 1, we focussed primarily on having the requirements be traceable and actionable. In that sprint, we gained a lot of understanding of how requirements should be designed and tested. This led to the requirements being documented; traceable; actionable and testable in this sprint. This here document hereby shows the process we used to document the current sprints requirements.
+Requirements need to be documented; traceable; actionable and testable. In sprint 1, we focussed primarily on having the requirements be traceable and actionable. In this sprint, we went in with the knowledge to accomplish most tasks that were of the same nature as prior tasks, however, significant research would have to be placed into providing new functionalities that were requested by the product owner. This led to the documented; traceable; actionable, and testable requirements in this sprint. This document hereby shows the process we used to document the current sprints requirements.
 
 The following 5 requirements were given by the customer for this sprint:
-1.	A toast message should be displayed when incorrect data is entered into defined fields
-2.	A user should receive an email when they register as a form of confirmation
-3.	There should be a credit system implemented
-4.	There should be an implemented way to track the users' clicks (Non-functional)
-5.	The user interface needs to be redesigned into something more accommodating (Non-functional)
+1.	A user should be presented with recommendations of products that they would most likely like to purchase (must not include orders that they have already purchased)
+2.	There should now be a multitude of products for the user to purchase (100±)
+3.	There should be a way to see and track the purchases that a user has made
+4.	There should be changes to the credit system. The user should be given 100 000 upon registration and to add more they should do it from their profile page
+5.	There should be changes to the checkout system. The order must have an address; the user can add items to their cart without being logged in
 
 As with the prior sprint, we decided to split the project into several categories, with each member of the team choosing which category they would like to be a part of. The list of the categories and the corresponding members is as follows:
 •	Admin: Nelson Okafor (2323965); Duran Reddy (2353785)
@@ -25,7 +25,7 @@ As with the prior sprint, we decided to split the project into several categorie
 •	Testing: Dylan Tjabring (2302997); Liam Carstens (2304903); Yoshailen Michael (2338894) 
 
 
-As with the prior sprint, the requirements were divided up into user stories; tasks, and user acceptance tasks based on the individuals in the group. All these tasks were individually considered and made by each team respectively on the day of the first meeting with the client (10/04/2022). The following represents how each team split up the requirements into their user stories; tasks and user acceptance tasks
+As with the prior sprint, the requirements were divided up into user stories; tasks, and user acceptance tasks based on the individuals in the group. All these tasks were individually considered and made by each team respectively on the first day that was agreed upon to start the sprint (11/05/2022). The following represents how each team split up the requirements into their user stories; tasks and user acceptance tasks
 
 
 ### Admin: (Nelson, Duran) ###
@@ -35,176 +35,226 @@ As with the prior sprint, the requirements were divided up into user stories; ta
 
 
 ### Back-End: (Michael, Dylan, Ama, Yoshailen, Hewitt) ###
-Requirement 1: A toast message should be displayed when incorrect data is entered into defined fields
+
+Requirement 1: A user should be presented with recommendations of products that they would most likely like to purchase (must not include orders that they have already purchased)
 
 > 1. User stories:
-> > 1.1 As a user, when I log in then I receive a toast message stating that I logged in so that the I know that I am logged in
-
-> > 1.2 As a user, when I fail to login then I receive a toast message saying that I failed to log in so I know that my login attempt was unsuccessful
-
-> > 1.3 As a user, when I fail to register then I receive a toast message saying that I failed to register and why so that I know the proper data entries for each respective field
-
-> > 1.4 As a user, when I successfully register then I receive a toast message saying that I successfully registered so that I know that account has been made
+> > 1.1 As a user, I am recommended similar products to purchase so that I am more likely to find products that I want to buy
 
 > 2. Tasks:
-> > 2.1  Make a toast message for a successful login (US: 1.1)
+> > 2.1  Use K means to cluster users based on their last 20 clicks (US: 1.1)
 
-> > 2.2 Make a toast message for an unsuccessful login (US: 1.2)
+> > 2.2 Update clusters on change to latest clicks (US: 1.1)
 
-> > 2.3 Make a toast message for the unsuccessful registration including what details they got incorrect (US: 1.3)
-
-> > 2.4 Make the toast message for a successful registration (US: 1.4)
+> > 2.3 Recommend based on which cluster they are in (US: 1.1)
 
 > 3. User Acceptance Tasks:
-> > 3.1 Given that I am a user when I log in successfully then I receive a toast message stating such (US: 1.1)
+> > 3.1 Given that I am a user when I look at the home page or product page, then I am given recommendations on products that I think I may like (US: 1.1)
 
-> > 3.2 Given that I am a user when I log in unsuccessfully then I receive a toast message stating such (US: 1.2)
-
-> > 3.3 Given that I am a user, when I register unsuccessfully then I receive a toast message stating what details were incorrectly entered (US: 1.3)
-
-> > 3.4 Given that I am a user when I register successfully then I receive a toast message stating such (US: 1.4)
-
-
-
-Requirement 2: A user should receive an email when they register as a form of confirmation
+Requirement 2: There should now be a multitude of products for the user to purchase (100±)
 
 > 1. User Stories:
-> > 1.1 As a user, when I register successfully, then I get an email notifying me that I have been registered so that I can be sure that no one has made an account in my name
+> > 1.1 As a user, when I view the home page, there should be a carousel that will represent the different categories, that when pressed will take you to the product page for each category so that we can display the products in a more user-friendly manner
 
 > 2. Tasks:
-> > 2.1 Create a transporter object to send emails (US: 1.1)
+> > 2.1 Implement on click methods to take you to the necessary page (US: 1.1)
 
-> > 2.2 Create a new Gmail account (US: 1.1)
-
-> > 2.3 Create an event handler on the registration button (US: 1.1)
+> > 2.2 Get the items from the database to display on the page (US: 1.1)
 
 > 3. User Acceptance Tasks:
-> > 3.1 Given that I am a user when I register successfully then I receive an email notifying me that I registered (US: 1.1)
+> > 3.1 Given that I am a user when I click on a category in the carousel then I will be taken to the product page for that category (US: 1.1)
 
-Requirement 3: There should be a credit system implemented
+Requirement 4: There should be changes to the credit system. The user should be given 100 000 upon registration and to add more they should do it from their profile page
 
 > 1. User Stories:
-> > 1.1 As a registered user, I can see my credit balance on the home screen so that I can see what I can purchase
-
-> > 1.2 As a registered user, I can add credits to my account to be able to purchase products
+> > 1.1 As a registered user, when I am on my profile I can click a button to add credits to my account so that I can purchase more products
 
 > 2. Tasks:
-> > 2.1 When user logs in or registers, call the getCredits function and display their credits (US: 1.1)
+> > 2.1 Take in how many credits they want (US: 1.1)
 
-> > 2.2 On the cart page, add a button that is linked to the addCredits function that will addCredits to the user's account (US: 1.2)
+> > 2.2  Add the credits to the account upon pressing the confirmation button (US: 1.1)
+
+> > 2.3 Validate the number that they entered (US: 1.1)
+
+> > 2.4 Add a toast message saying that the credits were added to their account (US: 1.1)
 
 > 3. User Acceptance Tasks:
-> > 3.1 Given that I am a user when I am logged in, the home page will display my number of credits (US: 1.1)
+> > 3.1 Given that I am a user when I press the button to add credits to my account, then the specified amount of credits is added to my account (US: 1.1)
 
-> > 3.2 Given that I am a user when clicking the button to add credits then credits are added to the user's account (US: 1.2)
 
-Requirement 4: There should be an implemented way to track the users' clicks (Non-functional thus no user stories)
+Requirement 5: There should be changes to the checkout system. The order must have an address; the user can add items to their cart without being logged in
 
-> 1. Tasks:
-> > 1.1 When a user clicks on a product called the clicked method
+> 1. User Stories:
+> > 1.1 As a registered user, I can create multiple addresses to send my deliveries to such that the delivery goes to the address that I want it to go to
 
-> 2. User Acceptance Tasks
-> > 2.1 Given I am a user, when I click on a product then my clicks variable is altered (T: 1.1)
+> > 1.2 As a user, I can add items to my cart without logging in, to keep myself engaged/ so that I know if I want to purchase from the site before I make an account
+
+> 2. Tasks:
+> > 2.1 To add an address, get the data that they inputted (US: 1.1)
+
+> > 2.2 Validate their address using the Google Maps API (US: 1.1)
+
+> > 2.3 Call method to get all the user's addresses (US: 1.1)
+
+> > 2.4 Use a cookie implementation to do this (US: 1.2)
+
+> > 2.5 Call the addToCart method on products when they register (US: 1.2)
+
+> > 2.6 Toast Message about Cookie implementation (US: 1.2)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a user, when I try to check out then I have the option to choose between my list of predefined addresses or add a new one (US: 1.1)
+
+> > 3.2 Given that I am a user that is not logged in, when I populate a cart with products and reload a site, then I retain access to that cart (on the same device) (US: 2.1)
 
 
 ### Database: (Liam, Duran) ###
-Requirement 3:  There should be a credit system implemented
 
-> 1. User Stories:
-> > 1.1 As a user as I want to be able to add credits to my account so that I can purchase products
-
-> > 1.2 As a user I want to be able to make orders so that I can purchase products (polish)
-
-> > 1.3 As a user I want to be able to keep my shopping cart over sessions so that I don't have to keep adding them each time I log in (polish)
-
-> 2. Tasks
-> > 2.1 Add a credit attribute to each user (US: 1.1)
-
-> > 2.2 Create a function to update the user's credits (US: 1.1)
-
-> > 2.3 Add an attribute when creating a user via firebase functions to allocate them credits variable upon registration (US: 1.1)
-
-> > 2.4 Create an order table (US: 1.2)
-
-> > 2.5 Create a function that will allow us to write to the order table (US: 1.2)
-
-> > 2.6 Create a function to get all the user's orders (US: 1.2)
-
-> > 2.7 Add a method that moves items from the cart into orders upon confirming the order (US: 1.2)
-
-> > 2.8 Add attributes to user's documents to give them a list of products (with product ids) based on what they have in their cart (US: 1.3)
-
-> > 2.9 Add this array as an attribute in the user creation function (US: 1.3)
-
-> > 2.10 Create a function to get all the items within a user's cart (US: 1.3)
-
-> > 2.11 Create a function to update the user's cart (US: 1.3)
-
-> > 2.12 Create a function to remove all items in the user's cart (US: 1.3)
-
-> 3. User Acceptance Tasks:
-> > 3.1 Given that I am a user when I click the credit adding a button, I "received" the credits in my account (US: 1.1)
-
-> > 3.2 Given that I am a user, I can create orders which I can then use to make a purchase (US: 1.2)
-
-> > 3.3 Given that I am a user, when I log out or end my session, then my shopping cart should be stored in the state that I left it in (US: 1.3)
-
-Requirement 4: There should be an implemented way to track the users' clicks (Non-functional thus no user stories)
+Requirement 1: A user should be presented with recommendations of products that they would most likely like to purchase (must not include orders that they have already purchased) (Non-functional requirement for databases)
 
 > 1. Tasks:
-> > 1.1 Add an array of products based on the last 100 clicks on products by the user as an attribute
+> > 1.1 Change the click format to store the time that each click was done at
 
-> > 1.2 Edit the registration function to add this array as an attribute
+> > 1.2 Change max clicks to 20
 
-> > 1.3 Create a function that will update this array
+> 2. User Acceptance Tasks (just for testers):
+> > 2.1 Check that the recommendations are based on the 20 most recent user clicks (T: 1.1)
 
-> 2. User Acceptance Tasks:
-> > 2.1 Check that clicking on a product actually 'updates' the array of the user's last clicks (T: 1.1)
+> > 2.2 Check that the recommendations are based on the 3 most recent orders (T: 1.2)
 
-> > 2.2 Check if the fetching is accurate (T: 1.2)
+Requirement 2: There should now be a multitude of products for the user to purchase (100±)
 
-> > 2.3 Check if the buffer accurately updates (T: 1.3)
+> 1. User Stories:
+> > 1.1 As a user, when I access the site, there must be a plethora of products available so that I am more likely to purchase from the website
 
+> 2. Tasks:
+> > 2.1 Add 100 products (US: 1.1)
+
+> > 2.2 10 products for each category (Graphics cards, monitors, keyboards, mouses, CPU, RAM, Storage, PSU, Chasis, Fans) (2 or more images in png format if possible) (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a user when I view the products on the site, then I will see the wide variety of the products available for purchase (US: 1.1)
+
+Requirement 3: There should be a way to see and track the purchases that a user has made
+
+> 1. User Stories:
+> > 1.1 As a user when I view my orders, then I can see what stage the order is currently in so that I can track it
+
+> 2. Tasks:
+> > 2.1 Create an update function to the order's status (US: 1.1)
+
+> > 2.2 Update getOrders method to use user_orders in order reduce complexity (US: 1.1)
+
+> > 2.3 Change orders table to not include order_user_email (US: 1.1)
+
+> > 2.4 Change user docs to have an array that stores all their order ids (US: 1.1)
+
+> 3. User Acceptance Tests:
+> > 3.1 Given that I am a user, when I view my orders page, then I can see the progress of each of my orders (based on the current progression) (US: 1.1)
+
+Requirement 4: There should be changes to the credit system. The user should be given 100 000 upon registration and to add more they should do it from their profile page
+
+> 1. User Stories:
+> > 1.1 As a user when I create an account I should be given 100 000 credits so that I can make immediate purchases without needing to add credits
+
+> 2. Tasks:
+> > 2.1 Change credit allocation to 100 000 on user creation (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a new user, when after I create my account then I should have a credit balance of 100 000 (US: 1.1)
+
+
+Requirement 5: There should be changes to the checkout system. The order must have an address; the user can add items to their cart without being logged in
+
+> 1. User Stories:
+> > 1.1 As a user, when I try to make an order, I will be presented with the option of where I want to deliver my order so that delivery to the wrong address does not occur
+
+
+> 2. Tasks:
+> > 2.1 Create an address collection (US: 1.1)
+
+> > 2.2 Addresses should have the following attributes: Number, Street, Suburb, City, Province, Area Code (US: 1.1)
+
+> > 2.3 Append users' documents to include an array of all their addresses (not needed as we are going to rewipe the database) (US: 1.1)
+
+> > 2.4 Update all current user functions (US: 1.1)
+
+> > 2.5 Add all necessary functions to use the address feature (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a user, when I try to make an order, then I will be presented with the option to either use an existing address or create a new address to deliver my package to (US: 1.1)
 
 ### Front-End: (Michael, Ama, Hewitt, Nelson) ###
 
-Requirement 1: A toast message should be displayed when incorrect data is entered into defined fields
+Requirement 1: A user should be presented with recommendations of products that they would most likely like to purchase (must not include orders that they have already purchased)
 
-> 1. User Stories:
-> > 1.1 As a user, when I provide incorrect inputs, I should be indicated with highlighted fields to show what details must be corrected
+> 1. User stories:
+> > 1.1 1. As a user, when I go to the home page, there will be a bunch of product recommendations that will allow me to find products that I want way easier
+
+> > 1.2 As a user, when I go to the product page, there will be a bunch of product recommendations that will allow me to find products that I want way easier
 
 > 2. Tasks:
-> > 2.1 Highlight fields with incorrect input data (US: 1.1)
+> > 2.1 Create the component on the home page to display recommendations (US: 1.1)
+
+> > 2.2 Use the same component created above to display recommendations on the product page (US: 1.2)
 
 > 3. User Acceptance Tasks:
-> > 3.1 Given the input in my details is incorrectly entered when registering, then the appropriate input field should be highlighted in red (US: 1.1)
+> > 3.1 Given that I am a user when I go to the home screen, then I will see product recommendations for me (US: 1.1)
 
-Requirement 3:  There should be a credit system implemented
+> > 3.2 Given that I am a user when I go to the product screen, then I will see product recommendations for me (US: 1.2)
+
+Requirement 2: There should now be a multitude of products for the user to purchase (100±)
 
 > 1. User Stories:
-> > 1.1 As a user, I can click a button to add credits to my account so that I can have the appropriate amount of products to make purchases
+> > 1.1 As a user, I will be able to find products of the same category on one page so that I can find the product that I am looking for easier
 
 > 2. Tasks:
-> > 2.1 Add a button to add a specified amount of credits (US: 1.1)
+> > 2.1 Create the category page (US: 1.1)
 
-> 3. User Acceptance Tests:
-> > 3.1 Given I am a user when I am logged in then there is a button that I can press to add credit to my account (US: 1.1)
+> > 2.2 Get the items from the database to display on the page (US: 1.1)
 
-Requirement 5: The user interface needs to be redesigned into something more accommodating (Non-functional thus no user stories)
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a user, when I am on a category page, then all items of that category will be visible (US: 1.1)
 
-> 1. Tasks:
-> > 1.1 Change Nav Bar
+Requirement 4: There should be changes to the credit system. The user should be given 100 000 upon registration and to add more they should do it from their profile page
 
-> > 1.2 Add logout button
+> 1. User Stories:
+> > 1.1 As a user, I have my profile page so that I can see all necessary data that the site stores about me
 
-> > 1.3 Change cart button to icon
+> > 1.2 As a user, I can add credits to my account from my home page so that I can purchase more products
 
-> > 1.4 Change colour scheme
+> 2. Tasks:
+> > 2.1 Implement tab view (US: 1.1)
 
-> > 1.5 Implement carousel
+> > 2.2 Details (US: 1.1)
 
-> 2. User Acceptance Tasks:
-> > 2.1 Check that all new implementations are responsive (T: 1)
+> > 2.3 Orders (US: 1.1)
+
+> > 2.4 Logout/Switch Users (US: 1.1)
+
+> > 2.5 Add a circle at the end of the navbar to take the user to their profile (US: 1.1)
+
+> > 2.6 Credit amount (US: 1.2)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a registered user when I am logged in then I have the option to go to my profile page (US: 1.1)
+
+> > 3.2 Given that I am a registered user, when I am logged in and go to the add credits option on my profile page, then I can add credits to my account (US: 1.2)
+
+Requirement 5: There should be changes to the checkout system. The order must have an address; the user can add items to their cart without being logged in
+
+> 1. User Stories:
+> > 1.1 As a user, when I try to make an order, I will be presented with the option of where I want to deliver my order so that delivery to the wrong address does not occur
+
+> 2. Tasks:
+> > 2.1 Create an address component to display each address (US: 1.1)
+
+> > 2.2 Create a loop to display components with addresses (US: 1.1)
+
+> > 2.3  Create an add address screen (US: 1.1)
+
+> 3. User Acceptance Tasks:
+> > 3.1 Given that I am a user, when I try to make an order, then I will be presented with the option to either use an existing address or create a new address to deliver my package to (US: 1.1)
 
 
 ### GitHub: (Yoshailen, Hewitt) ###
@@ -221,69 +271,56 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Admin ###
 * Nelson
-1. compiled daily scrum meetings with Duran
-2. Designed the Use Case Diagram of the system
+
 
 * Duran
-1. Added _Requirements Analysis, Specification, and Completion for Sprint 2_
-2. Created Logically; Development and Physical view diagrams
-3. Will compile all the daily scrum meetings with Nelson
+1. Added _Requirements Analysis, Specification, and Completion for Sprint 3_
+2. Updated Logical; Development and Physical view diagrams
+3. Will compile all scrum meetings with Nelson
 4. Created the proof of scrum meetings document
 
 
 ### Back-End ###
 * Michael
-1. Set up an SMTP server
 
 * Ama
 
 * Yoshailen
-1. Added toast messages
+
 * Dylan
-1. Manual password hashing
 
 * Hewitt
-1. Store item clicks
-2. Functionality to display similar items
+
 
 ### Database ###
 * Liam
-1. Edited the structure and format of the database
-2. Updated images on firebase storage
+
 
 * Duran
-1. Created all code that would be needed to implement the changes on the database side for this sprint
-2. Edited prior code to reduce the time complexity
-
+1. Added half of the new products
+2. Updated older functions to be more in line with the current sprint
+3. Implemented address functionality
 
 ### Front-End ###
 * Michael
-1. Implemented registration notification via email 
+
 
 * Hewitt
-1. Created the Item page
-2. Created the Cart page
+
 
 * Nelson
-1. Improved the UI design and styling
-2. Improve color scheme.
 
 
 ### GitHub ###
 * Yoshailen
-1. Made a sprint 2 release
+
 * Hewitt
-1. General Management
+
 
 
 ###  Testing ###
 * Dylan 
-1. Started tests for manual password hashing
 
 * Liam
-1. Made test suite for loginUtils file
-2. worked on the firebase_functions test
-3. fixed circleCI and CodeCov to generate coverage correctly
 
 * Yoshailen
-1. Helped fix circleCI whenever it broke
