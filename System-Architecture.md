@@ -173,7 +173,7 @@ loginUtils
 
 registration
 
-![registration_class_diagram](https://user-images.githubusercontent.com/92608156/166521421-9eeea477-5d9d-4ed6-84e9-2755cbd8ed0a.png)
+![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/169362267-ea7a153a-3dbe-4409-b01b-b6c0529e4554.PNG)
 
 userDetails
 
