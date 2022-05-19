@@ -160,15 +160,16 @@ Class Diagrams
 
 database_functions:
 
-![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/166521399-87d166f6-c0e2-437f-85f4-c216c8ab31b3.png)
+![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/169360671-282c978d-1357-4f52-9b9e-d20469e1b3fb.png)
 
 hashing:
 
-![hashing_class_diagram](https://user-images.githubusercontent.com/92608156/166521410-d48c37d3-0997-422a-a3de-bebea8622bfd.png)
+![hashing_class_diagram](https://user-images.githubusercontent.com/92608156/169360715-63d32ca0-6ead-46e2-b558-61bc7b3bfe0a.png)
+
 
 loginUtils
 
-![loginUtils_class_diagram](https://user-images.githubusercontent.com/92608156/166521414-77d250f8-c40b-4ac0-a8e6-53705270f209.png)
+![loginUtils_class_diagram](https://user-images.githubusercontent.com/92608156/169360774-f56de4b7-a459-44c4-99bd-35dc60daf4fc.PNG)
 
 registration
 
@@ -176,7 +177,12 @@ registration
 
 userDetails
 
-![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/166521425-1912da57-9fb2-4fb9-bd5c-15bc9e5dd2de.png)
+![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/169360848-a14ce1ca-9ce7-4e9d-bf9e-cb895f9d3ee4.PNG)
+
+server
+
+![server_class_diagram](https://user-images.githubusercontent.com/92608156/169361118-ed9f5c14-3fc2-47df-89c2-1f1ddee1eb63.png)
+
 
 validation
 
@@ -186,7 +192,7 @@ State Diagrams:
 
 database_functions:
 
-![database_functions_state_diagram](https://user-images.githubusercontent.com/92608156/166523035-1f3aa943-7dfc-4c1d-9682-8f1d6a3f60ea.PNG)
+![database_functions_state_diagram](https://user-images.githubusercontent.com/92608156/169361214-7ba0417c-078a-48bc-9d17-256f30f2ad02.PNG)
 
 hashing:
 
@@ -202,7 +208,7 @@ registration
 
 userDetails
 
-![userDetails_state_diagram](https://user-images.githubusercontent.com/92608156/166523051-2e17d93d-9bf9-46c7-bfd3-b0c6b3171a18.PNG)
+![userDetails_state_diagram](https://user-images.githubusercontent.com/92608156/169361253-75aa9efc-f1df-47c8-bbc1-3bffd1389c13.PNG)
 
 validation
 
