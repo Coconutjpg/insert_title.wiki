@@ -220,7 +220,7 @@ validation
 
 Component Diagram
 
-![component_diagram](https://user-images.githubusercontent.com/92608156/166524658-3060ed20-08e1-464a-b3e4-ed810f8bbb94.PNG)
+![component_diagram_sprint3](https://user-images.githubusercontent.com/92608156/169600620-0bd858a5-fc2d-45eb-a83c-f68ec6cb6c35.PNG)
 
 
 ***
