@@ -275,7 +275,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Duran
 1. Added _Requirements Analysis, Specification, and Completion for Sprint 3_
-2. Updated Logical; Development and Physical view diagrams
+2. Updated Logical; Development and Physical view diagrams and system architecture explanations
 3. Will compile all scrum meetings with Nelson
 4. Created the proof of scrum meetings document
 
@@ -300,6 +300,7 @@ The following is the list of all the tasks that the members of each group accomp
 1. Added half of the new products
 2. Updated older functions to be more in line with the current sprint
 3. Implemented address functionality
+4. Updated functions for better testing
 
 ### Front-End ###
 * Michael
