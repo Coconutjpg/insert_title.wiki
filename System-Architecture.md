@@ -107,17 +107,19 @@ There will also be a recommendation section that will base the recommendations o
 
 This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into components. The system is divided into the following components based on the 3-tier client-server architecture:
 The user interface contains anything that the user can interact with. In this sprint the following sub-components are within this user interface:
-1. Filtering and sorting the products
-2. Viewing the details of each individual product
-3. Logging into the software
-4. Registering as a user
-5. Signing out
-6. Adding products to the user's cart
-7. Increasing the number of credits the user's account has
+1. Viewing the details of each individual product
+2. Logging into the software
+3. Registering as a user
+4. Signing out
+5. Adding products to the user's cart
+6. Increasing the number of credits the user's account has
+7. Creating orders
+8. Adding addresses
+9. Recommendations for a user
 
 To do all of these things, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer. These subcomponents will be the code itself that will allow the aforementioned functions to be met.
-To keep track of all the changes in the data, a database was needed. The database itself is a component that will provide an interface to all the subcomponents within the application layer component.
-It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture.
+To keep track of all the changes in the data, a database was needed. The database itself will be split into multiple sub-components that will provide interfaces to all the subcomponents within the application layer component.
+It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture in order to ensure the security of the database.
 
 ### Process View ###
 
