@@ -12,7 +12,7 @@ The architecture for our system to be was decided early into the design process.
 
 1. We had an idea of what server we would be using for the software to be and knew that it would provide greater scalability; security and maintenance.
 
-2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution. This reduces the number of people allocated to a larger overall task and thus reduces confusion and communication problems between members.
+2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution. This reduces the number of people assigned to a more significant overall task and thus reduces confusion and communication problems between members.
 
 3. It will be easier to maintain; upgrade and test due to the separate layers.
 
@@ -29,7 +29,7 @@ Our 3-Tier Client-Server Architectural Style can be described as follows:
 2. Application layer: This will be used to handle the logic of the system and will be run in scripts on the clients' browser to handle the requests. 
 The language that would be used to accomplish this task is JavaScript and would make extensive use of the Node.js package for JavaScript.
 
-3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database. In addition, there will be another system set up and hosted on Heroku that will be responsible for storing updating and returning data related to the machine learning part of the software. 
+3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database. In addition, there will be another system set up and hosted on Heroku that will be responsible for storing updating, and returning data related to the machine learning part of the software. 
 
 Our reason for making these choices can be simplified as follows:
 > The reasonings behind using HTML; CSS; JavaScript and Node.js are:
@@ -63,7 +63,9 @@ Our reason for making these choices can be simplified as follows:
 
 1. Multitude of resources available for researching
 
-2. Allows the hosting of multiple services that the system would require to be always on. 
+2. Allows the hosting of multiple services that the system would require to be always on
+
+3. Easy to use with continuous development 
 
 ***
 ## **4+1 Architectural View Style** ##
@@ -104,16 +106,16 @@ In the case that the user wants to log out, they can click the hyperlink that wi
 If the user has logged into their account, they will be presented with the option to go to their account page. The components that will be displayed here will be:
 1. Their account details
 2. Their orders
-3. A credit option to increase the amount of credits that a user has in their account
+3. A credit option to increase the number of credits that a user has in their account
 
-There will also be a recommendation section that will base the recommendations on the user past orders and their 20 most recent clicks.
+There will also be a recommendation section that will base the recommendations on the user's past orders and their 20 most recent clicks.
 
 
 ### Development View ###
 
 This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into components. The system is divided into the following components based on the 3-tier client-server architecture:
 The user interface contains anything that the user can interact with. In this sprint the following sub-components are within this user interface:
-1. Viewing the details of each individual product
+1. Viewing the details of each product
 2. Logging into the software
 3. Registering as a user
 4. Signing out
@@ -145,7 +147,7 @@ In these scenarios we can expect the following requests to be made from the back
 2. User auth token is returned if their registration is successful
 3. A null auth token is returned by the database to let the back-end know that the user has signed out.
 4. An array of the products is returned to the back-end based on the query passed to the database.
-5. A success indicator is given in the event that a document is updated on the database, for example, user adding credits to their account or a document being created
+5. A success indicator is given if a document is updated on the database, for example, a user adding credits to their account or a document being created
 6. Indicators for all queries which will specify whether the request was made successfully to not
 
 The workflow of the system was designed with the intent of being relatively simple as it would make debugging simple and easy for members of different teams to understand the way the system is meant to respond in the case of the teams being rearranged. Each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory. This process was used to modularise the code as it would decrease the complexity and remove dependencies.
@@ -253,7 +255,7 @@ Component Diagram
 
 Deployment Diagram
 
-![deployment_diagram](https://user-images.githubusercontent.com/92608156/166524787-fe6c7c08-79d1-4df4-83a6-138edc3b909d.PNG)
+![deployment_diagram_sprint3](https://user-images.githubusercontent.com/92608156/169662348-bdf4872d-7188-4649-921c-7cc18244ca77.PNG)
 
 ### Scenarios ###
 
