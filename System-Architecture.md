@@ -26,7 +26,7 @@ Our 3-Tier Client-Server Architectural Style can be described as follows:
 1. Presentation layer: This will be used to handle the user interface and will be rendered on the user’s browser. The languages that will be used to accomplish this task are: CSS; HTML and React.
 
 2. Application layer: This will be used to handle the logic of the system and will be run in scripts on the clients' browser to handle the requests. 
-The language that would be used to accomplish this task is JavaScript and would make a lot of use of the Node.js package for JavaScript.
+The language that would be used to accomplish this task is JavaScript and would make extensive use of the Node.js package for JavaScript.
 
 3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database.
 
@@ -34,7 +34,7 @@ Our reason for making these choices can be simplified as follows:
 > The reasonings behind using HTML; CSS; JavaScript and Node.js are:
  1. They are the given standard for software that will provide services that the client wants. The client requires service-providing software, thus as a compromise, we decided to use software that would be able to run on the majority of the customer’s target audiences’ devices.
 
- 2. There are enough resources online for free that will allow us to learn at a fast pace.
+2. There are enough resources online for free that will allow us to learn at a fast pace.
 
 3. Provide all tools that we need to accomplish our tasks.
 
@@ -56,7 +56,7 @@ Our reason for making these choices can be simplified as follows:
 
 5. Provides additional functionalities that remove a lot of work on the application layer (i.e., user authentication and tracking).
 
-6. Run by Google, thus we can incorporate a common platform into the app and can use their analytic system.
+6. Run by Google, thus we can incorporate a common platform into the app and can use their implemented analysis system.
 
 
 ***
@@ -95,10 +95,18 @@ Should their registration be successful, they are directed back to the home page
 If the user decides to log in, they are required to enter the email address and the password of their account. In the case that this is correct, they are directed back to the home page where their name will be displayed letting them know that they are logged in.
 In the case that the user wants to log out, they can click the hyperlink that will sign them out, and their name will disappear, letting them know that they have successfully logged out.
 
+If the user has logged into their account, they will be presented with the option to go to their account page. The components that will be displayed here will be:
+1. Their account details
+2. Their orders
+3. A credit option to increase the amount of credits that a user has in their account
+
+There will also be a recommendation section that will base the recommendations on the user past orders and their 20 most recent clicks.
+
+
 ### Development View ###
 
 This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into components. The system is divided into the following components based on the 3-tier client-server architecture:
-The user interface contains anything that the user can interact with. In this sprint, it is very much limited, but the following sub-components are within this user interface:
+The user interface contains anything that the user can interact with. In this sprint the following sub-components are within this user interface:
 1. Filtering and sorting the products
 2. Viewing the details of each individual product
 3. Logging into the software
