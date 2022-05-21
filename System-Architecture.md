@@ -14,11 +14,12 @@ The architecture for our system to be was decided early into the design process.
 
 2. Due to the separation of concerns into three layers, we could allocate members to primarily focus on separate aspects of the software solution. This reduces the number of people allocated to a larger overall task and thus reduces confusion and communication problems between members.
 
-3. It will be easier to maintain; upgrade and test due to separate layers.
+3. It will be easier to maintain; upgrade and test due to the separate layers.
 
 4. There are a few layers. This reduces the complexity and reduces the chances of the system drifting into a monolithic system.
 
 5. As the layers are closed, a significant amount of processing must be done at each layer which prevents the formation of an architectural sinkhole.
+
 
 
 Our 3-Tier Client-Server Architectural Style can be described as follows:
@@ -28,7 +29,7 @@ Our 3-Tier Client-Server Architectural Style can be described as follows:
 2. Application layer: This will be used to handle the logic of the system and will be run in scripts on the clients' browser to handle the requests. 
 The language that would be used to accomplish this task is JavaScript and would make extensive use of the Node.js package for JavaScript.
 
-3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database.
+3. Database layer: This will handle the storage and retrieval of the data from a database. The Database Management System that we decided to use is Firebase’s Firestore database. In addition, there will be another system set up and hosted on Heroku that will be responsible for storing updating and returning data related to the machine learning part of the software. 
 
 Our reason for making these choices can be simplified as follows:
 > The reasonings behind using HTML; CSS; JavaScript and Node.js are:
@@ -58,6 +59,11 @@ Our reason for making these choices can be simplified as follows:
 
 6. Run by Google, thus we can incorporate a common platform into the app and can use their implemented analysis system.
 
+> The reasons why we decided to use Heroku include:
+
+1. Multitude of resources available for researching
+
+2. Allows the hosting of multiple services that the system would require to be always on. 
 
 ***
 ## **4+1 Architectural View Style** ##
@@ -119,34 +125,38 @@ The user interface contains anything that the user can interact with. In this sp
 
 To do all of these things, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer. These subcomponents will be the code itself that will allow the aforementioned functions to be met.
 To keep track of all the changes in the data, a database was needed. The database itself will be split into multiple sub-components that will provide interfaces to all the subcomponents within the application layer component.
-It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture in order to ensure the security of the database.
+It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture to ensure the database's security.
 
 ### Process View ###
 
 This view is mainly(and designed to be) used by system integrators for them to know the workflow and the interactions present within the system to be. Some things that the integrators can expect to occur are the following:
-The database is in a state of always listening, this means that it will be active throughout the entire use of the system, even when no user is using the product. The database will then get requests from the backend when the backend is prompted to retrieve a file from the database based on user input in the front end. Some examples of these inputs are:
+The database is in a state of always listening, this means that it will be active throughout the entire use of the system, even when no user is using the product. The database will then get requests from the backend when the backend is prompted to retrieve/create/update a file from the database based on user input in the front end. Some examples of these inputs are:
 1. User logging in
 2. User registering
 3. User logging out
 4. User filtering products
 5. User adding items to their cart
 6. User clicking products
+7. User creating an order
+8. User adding credits to their account
 
 In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
 1. User auth token is returned if they signed in with a viable account
 2. User auth token is returned if their registration is successful
 3. A null auth token is returned by the database to let the back-end know that the user has signed out.
 4. An array of the products is returned to the back-end based on the query passed to the database.
-5. A success indicator is given in the event that a document is updated on the database, for example, user adding credits to their account
+5. A success indicator is given in the event that a document is updated on the database, for example, user adding credits to their account or a document being created
+6. Indicators for all queries which will specify whether the request was made successfully to not
 
-As the current system is very barebones, the workflow of the system is quite simple, in the fact that each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory. This process was used to modularise the code as it would decrease the complexity and remove dependencies.
+The workflow of the system was designed with the intent of being relatively simple as it would make debugging simple and easy for members of different teams to understand the way the system is meant to respond in the case of the teams being rearranged. Each of the systems works asynchronously without the need to call upon other systems. For example, the workflow of the registration system is not dependent on the workflow of the login system. Thus, all the systems are self-explanatory. This process was used to modularise the code as it would decrease the complexity and remove dependencies.
 
 ### Physical View ###
 
 This view is to be used by the system manager and is used to describe the physical distribution and connection of components of the product.
-For the current sprint and all future sprints, the website itself will be hosted by Firebase's hosting functionality and the users will be able to access the website through their compatible devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React will be run from this browser. 
-The clients' browser will then generate artifacts which it will send to the Firebase Firestore Database that we have set up to be located in Western Europe as it is the closest server to the majority of the client's target audience. 
+For the current sprint and all future sprints, the website itself will be hosted by Firebase's hosting functionality and the users will be able to access the website through their compatible devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React files will be run on this browser. 
+The clients' browser will then generate artifacts which it will send to the Firebase Firestore Database that we have set up to be located in Western Europe as it is the closest server to the majority of the client's target audience and thus will reduce any form of communication delays should we have chosen another location. 
 The Firestore Database itself is a distributed database and thus the files are stored at multiple locations to preserve data security. However, when interfacing with the database, all the servers act as a single server which helps with a layer of abstraction. The database will then receive artifacts from the clients' browser and return artifacts to the client back if it is necessary.
+The Heroku hosting will take place on their dedicated servers. These servers will be in a state of 'always listening' which will allow them to immediately get requests sent their way. The applications that are hosted on the servers will receive artifacts that are sent from the clients' browser and either send artifacts back or perform the task that they are required to do.
 
 ### Scenarios ###
 
@@ -159,6 +169,10 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 6. View individual product
 7. View the user's shopping cart
 8. Add an item to the user's cart
+9. Create orders
+10. Add addresses
+11. View account details
+12. Add credits to their account
 
 ## UML Diagrams ##
 
