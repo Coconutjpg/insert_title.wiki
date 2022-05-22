@@ -271,6 +271,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Admin ###
 * Nelson
+1. Updated the use case diagrams and drew the Activity and Sequence diagrams
+2. Compiled scrum meetings with Duran
 
 
 * Duran
@@ -310,6 +312,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 
 * Nelson
+1. Implemented the suggestion of products with Hewitt
+2. Made further improvements to the UI of the system
 
 
 ### GitHub ###
