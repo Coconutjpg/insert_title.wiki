@@ -265,7 +265,6 @@ Use Case Diagram
 ### Process View ###
 
 
-
-![Activity diagram](https://user-images.githubusercontent.com/91213551/169715989-cb62386a-aa1e-4e13-9362-a1df356e4345.png)
+![Activitydiagram](https://user-images.githubusercontent.com/91213551/169717287-46f0f6d7-00f6-4465-a788-967aba9c8421.png)
 
 
