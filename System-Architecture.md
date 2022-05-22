@@ -263,7 +263,7 @@ Use Case Diagram
 ![usecase diagram](https://user-images.githubusercontent.com/91213551/169715974-4b83ea21-0690-4540-9e88-c1835260c3ba.png)
 
 ### Process View ###
-
+Activity Diagram
 
 ![Activitydiagram](https://user-images.githubusercontent.com/91213551/169717287-46f0f6d7-00f6-4465-a788-967aba9c8421.png)
 
