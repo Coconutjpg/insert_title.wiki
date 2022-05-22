@@ -260,7 +260,12 @@ Deployment Diagram
 ### Scenarios ###
 
 Use Case Diagram
+![usecase diagram](https://user-images.githubusercontent.com/91213551/169715974-4b83ea21-0690-4540-9e88-c1835260c3ba.png)
 
-![usecase](https://user-images.githubusercontent.com/91213551/167256022-547deb4b-e54b-42d1-81c3-45f156e93af4.png)
+### Process View ###
+
+
+
+![Activity diagram](https://user-images.githubusercontent.com/91213551/169715989-cb62386a-aa1e-4e13-9362-a1df356e4345.png)
 
 
