@@ -214,6 +214,10 @@ validation
 
 ![validation_class_diagram](https://user-images.githubusercontent.com/92608156/166521428-6cfa4068-d170-4984-bb45-ff638643a78b.png)
 
+app
+
+![app_class_diagram](https://user-images.githubusercontent.com/92608156/169757827-f8b91b51-7343-4838-997b-75b5ca591dcb.png)
+
 State Diagrams:
 
 database_functions:
@@ -239,6 +243,11 @@ userDetails
 validation
 
 ![validation_state_diagram](https://user-images.githubusercontent.com/92608156/166523056-53378bed-608e-4206-846d-e8a87daade78.PNG)
+
+app
+
+![app_state_diagram](https://user-images.githubusercontent.com/92608156/169758092-17f58e36-34b6-4243-a976-330c503057b6.PNG)
+
 
 ***
 
