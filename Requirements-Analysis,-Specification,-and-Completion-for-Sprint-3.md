@@ -288,7 +288,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Ama
 
 * Yoshailen
-
+1. Added address verification using google maps geocoding api
 * Dylan
 
 * Hewitt
@@ -318,7 +318,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### GitHub ###
 * Yoshailen
-
+1. Made a release for Sprint 3
 * Hewitt
 
 
@@ -329,3 +329,5 @@ The following is the list of all the tasks that the members of each group accomp
 * Liam
 
 * Yoshailen
+1. Made tests for database_functions
+2. Helped fix CircleCI errors
