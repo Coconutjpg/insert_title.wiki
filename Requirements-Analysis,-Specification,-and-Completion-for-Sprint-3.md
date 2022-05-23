@@ -297,7 +297,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Database ###
 * Liam
-
+1. Added half of the new products
+2. Corrected original images so they are transparent 
 
 * Duran
 1. Added half of the new products
@@ -331,6 +332,7 @@ The following is the list of all the tasks that the members of each group accomp
 3. Made tests for registration.js
 
 * Liam
+1. Made Tests for database_functions.js
 
 * Yoshailen
 1. Made tests for database_functions
