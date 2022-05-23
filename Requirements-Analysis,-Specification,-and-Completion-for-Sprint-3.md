@@ -284,6 +284,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Back-End ###
 * Michael
+1. Added button to increase users balance
+2. Baked cookies
 
 * Ama
 
@@ -310,7 +312,9 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Front-End ###
 * Michael
-
+1. Implemented carousel with Hewitt
+2. Worked on the profile page with Ama
+3. Worked on styling with Nelson
 
 * Hewitt
 1. Suggestions with Nelson
