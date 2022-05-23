@@ -290,6 +290,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Yoshailen
 1. Added address verification using google maps geocoding api
 * Dylan
+1. Hosted python script on heroku for ML clustering
 
 * Hewitt
 
@@ -325,6 +326,9 @@ The following is the list of all the tasks that the members of each group accomp
 
 ###  Testing ###
 * Dylan 
+1. Made tests for hashing.js
+2. Extended tests for loginUtils.js
+3. Made tests for registration.js
 
 * Liam
 
