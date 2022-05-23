@@ -293,6 +293,8 @@ The following is the list of all the tasks that the members of each group accomp
 1. Hosted python script on heroku for ML clustering
 
 * Hewitt
+1. Recommendations backend with Dylan
+2. Order Creation
 
 
 ### Database ###
@@ -311,6 +313,10 @@ The following is the list of all the tasks that the members of each group accomp
 
 
 * Hewitt
+1. Suggestions with Nelson
+2. Address Form
+3. Address Selection on Checkout
+4. Carousel with Michael
 
 
 * Nelson
@@ -322,6 +328,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Yoshailen
 1. Made a release for Sprint 3
 * Hewitt
+1. General Support
 
 
 
