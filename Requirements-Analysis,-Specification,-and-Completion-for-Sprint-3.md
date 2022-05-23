@@ -293,7 +293,7 @@ The following is the list of all the tasks that the members of each group accomp
 1. Hosted python script on heroku for ML clustering
 
 * Hewitt
-1. Recommendations backend with Dylan
+1. Recommendations backend (Clustering) with Dylan
 2. Order Creation
 
 
