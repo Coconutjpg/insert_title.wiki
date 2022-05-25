@@ -222,10 +222,16 @@ State Diagrams:
 
 database_functions:
 
-![database_functions_state_diagram](https://user-images.githubusercontent.com/92608156/169361214-7ba0417c-078a-48bc-9d17-256f30f2ad02.PNG)
-
 ![database_diagrams_1](https://user-images.githubusercontent.com/92608156/170359778-fe8797e0-3bd9-4040-a1eb-1760035b8ceb.PNG)
 
+
+![database_diagrams_2](https://user-images.githubusercontent.com/92608156/170359886-5e1e3eea-d281-4cc5-97a5-214b0bb4d884.PNG)
+
+
+![database_diagrams_3](https://user-images.githubusercontent.com/92608156/170359919-cd880bc6-e8ac-4436-b525-08749505bb19.PNG)
+
+
+![database_diagrams_4](https://user-images.githubusercontent.com/92608156/170359940-7130cea6-455b-4f93-a7d0-2d5c2270b52e.PNG)
 
 
 hashing:
