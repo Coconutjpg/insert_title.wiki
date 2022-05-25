@@ -224,7 +224,8 @@ database_functions:
 
 ![database_functions_state_diagram](https://user-images.githubusercontent.com/92608156/169361214-7ba0417c-078a-48bc-9d17-256f30f2ad02.PNG)
 
-![database_diagrams_1](https://user-images.githubusercontent.com/92608156/170359318-9580aa8f-7879-4da4-b9fd-6e40e85acb05.PNG)
+![database_diagrams_1](https://user-images.githubusercontent.com/92608156/170359778-fe8797e0-3bd9-4040-a1eb-1760035b8ceb.PNG)
+
 
 
 hashing:
