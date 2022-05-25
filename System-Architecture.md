@@ -104,9 +104,13 @@ If the user decides to log in, they are required to enter the email address and 
 In the case that the user wants to log out, they can click the hyperlink that will sign them out, and their name will disappear, letting them know that they have successfully logged out.
 
 If the user has logged into their account, they will be presented with the option to go to their account page. The components that will be displayed here will be:
-1. Their account details
-2. Their orders
+1. Their account details -> where there will be able to change all details that they entered when they logged in
+2. Their orders -> where they can view details about their orders
 3. A credit option to increase the number of credits that a user has in their account
+
+In addition to this, should a user have purchased a product before, they will be allowed to review it. Their review will affect the rating of the product and will be displayed alongside the product. The rating will consist of:
+1. An optional comment
+2. A score out of 5
 
 There will also be a recommendation section that will base the recommendations on the user's past orders and their 20 most recent clicks.
 
@@ -124,6 +128,9 @@ The user interface contains anything that the user can interact with. In this sp
 7. Creating orders
 8. Adding addresses
 9. Recommendations for a user
+10. Rating products
+11. Changing the user's details
+12. Viewing the user's past orders
 
 To do all of these things, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer. These subcomponents will be the code itself that will allow the aforementioned functions to be met.
 To keep track of all the changes in the data, a database was needed. The database itself will be split into multiple sub-components that will provide interfaces to all the subcomponents within the application layer component.
@@ -141,6 +148,8 @@ The database is in a state of always listening, this means that it will be activ
 6. User clicking products
 7. User creating an order
 8. User adding credits to their account
+9. User changing their account details
+10. User rating products
 
 In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
 1. User auth token is returned if they signed in with a viable account
@@ -175,6 +184,9 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 10. Add addresses
 11. View account details
 12. Add credits to their account
+13. Changing account details
+14 Writing reviews
+15. Viewing their orders
 
 ## UML Diagrams ##
 
