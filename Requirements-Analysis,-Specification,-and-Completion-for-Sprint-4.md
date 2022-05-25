@@ -217,6 +217,11 @@ The following is the list of all the tasks that the members of each group accomp
 * Nelson
 
 * Duran
+1. Did admin notes
+2. Did user story breakdowns with each team
+3. Created the requirements document for this sprint
+4. Created and maintained the proof of scrum meetings for this sprint
+5. Updated UMLs to make them more visible
 
 
 ### Back-End ###
@@ -235,6 +240,8 @@ The following is the list of all the tasks that the members of each group accomp
 * Liam
 
 * Duran
+1. Updated documents and functions to be more aligned with the current sprint's demands
+2. Added new functions that were necessary for this sprint
 
 ### Front-End ###
 * Michael
