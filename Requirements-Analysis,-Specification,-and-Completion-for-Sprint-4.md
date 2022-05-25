@@ -134,9 +134,8 @@ Requirement 3: Users should be able to view their prior orders.
 
 > > 2.2 Add a field in the user's doc to store all their prior orders (US: 1.1)
 
-> > 2.3 Change arrival date to be 10 days in the future (US: 1.1)
+> > 2.3 Change arrival date to be TBD which will be used as a placeholder in the future (US: 1.1)
 
-> > 2.2 10 products for each category (Graphics cards, monitors, keyboards, mouses, CPU, RAM, Storage, PSU, Chasis, Fans) (2 or more images in png format if possible) (US: 1.1)
 
 > 3. User Acceptance Tasks:
 > > 3.1 Given that I am a user when I try to access my prior orders page then all my prior orders will be displayed
