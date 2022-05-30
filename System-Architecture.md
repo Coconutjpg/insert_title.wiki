@@ -257,6 +257,11 @@ app
 
 State Diagrams:
 
+address:
+
+![address_state_diagram](https://user-images.githubusercontent.com/92608156/171060306-fe97ece0-4393-447b-9d2b-b853c77f0ca0.PNG)
+
+
 database_functions:
 
 ![database_diagrams_1](https://user-images.githubusercontent.com/92608156/170359778-fe8797e0-3bd9-4040-a1eb-1760035b8ceb.PNG)
@@ -268,7 +273,10 @@ database_functions:
 ![database_diagrams_3](https://user-images.githubusercontent.com/92608156/170359919-cd880bc6-e8ac-4436-b525-08749505bb19.PNG)
 
 
-![database_diagrams_4](https://user-images.githubusercontent.com/92608156/170359940-7130cea6-455b-4f93-a7d0-2d5c2270b52e.PNG)
+![database_diagrams_4](https://user-images.githubusercontent.com/92608156/171060255-05e2c353-b3ae-4112-ab26-61473f27e3c4.PNG)
+
+
+![database_diagrams_5](https://user-images.githubusercontent.com/92608156/171060270-4dac2721-417d-4ad4-95d4-87968b6d0f65.PNG)
 
 
 hashing:
@@ -278,6 +286,23 @@ hashing:
 loginUtils
 
 ![loginUtils_state_diagram](https://user-images.githubusercontent.com/92608156/166523043-447d8395-b2b4-476d-a58b-8148bc682427.PNG)
+
+profile_validation
+
+![profile_validation_state_diagram](https://user-images.githubusercontent.com/92608156/171060343-e5d73ba6-7a5b-4a9b-ab67-2fd1140ff91c.PNG)
+
+rating
+
+![rating_state_diagram](https://user-images.githubusercontent.com/92608156/171060361-275adb3e-3c32-4f44-8add-77141ebb806c.PNG)
+
+recommendations
+
+![recommendations__diagrams_1](https://user-images.githubusercontent.com/92608156/171060375-9c01bae8-1a67-4f17-8f98-3f272a33de0c.PNG)
+
+![recommendations__diagrams_2](https://user-images.githubusercontent.com/92608156/171060384-cd325556-6719-4f44-a19b-6880832c4ca0.PNG)
+
+![recommendations__diagrams_3](https://user-images.githubusercontent.com/92608156/171060395-eb70dbf8-2af0-418c-a2bc-094f2922b4b5.PNG)
+
 
 registration
 
