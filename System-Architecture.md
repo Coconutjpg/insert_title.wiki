@@ -198,7 +198,7 @@ Class Diagrams
 
 database_functions:
 
-![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/169360671-282c978d-1357-4f52-9b9e-d20469e1b3fb.png)
+![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/171048184-cef2a664-dfb9-46e1-bdc0-38c0b1dcf046.png)
 
 hashing:
 
