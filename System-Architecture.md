@@ -327,7 +327,7 @@ app
 
 Component Diagram
 
-![component_diagram_sprint3](https://user-images.githubusercontent.com/92608156/169600620-0bd858a5-fc2d-45eb-a83c-f68ec6cb6c35.PNG)
+![component_diagram_sprint4](https://user-images.githubusercontent.com/92608156/171061140-5775b311-85bb-4644-973c-0913b99ff4bd.PNG)
 
 
 ***
