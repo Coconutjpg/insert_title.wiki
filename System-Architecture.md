@@ -196,26 +196,51 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 
 Class Diagrams
 
+address:
+
+![address_class_diagram](https://user-images.githubusercontent.com/92608156/171053542-62ab554d-fe67-4271-ad05-9f4f9b69b8ee.png)
+
+
 database_functions:
 
 ![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/171048184-cef2a664-dfb9-46e1-bdc0-38c0b1dcf046.png)
 
+
 hashing:
 
-![hashing_class_diagram](https://user-images.githubusercontent.com/92608156/169360715-63d32ca0-6ead-46e2-b558-61bc7b3bfe0a.png)
+![hashing_class_diagram](https://user-images.githubusercontent.com/92608156/171053565-3b7a64e8-a4cc-4203-8871-28bc677877ec.png)
 
 
 loginUtils
 
-![loginUtils_class_diagram](https://user-images.githubusercontent.com/92608156/169360774-f56de4b7-a459-44c4-99bd-35dc60daf4fc.PNG)
+![loginUtils_class_diagram](https://user-images.githubusercontent.com/92608156/171053606-2c3661e4-3f0a-4394-86c0-903010b6ab0a.PNG)
+
+
+profile_validation
+
+![profile_validation_class_diagram](https://user-images.githubusercontent.com/92608156/171053642-97f9aca2-4bbf-4150-888b-89d5697c550f.PNG)
+
+
+rating
+
+![rating_class_diagram](https://user-images.githubusercontent.com/92608156/171053662-23996255-b6b1-4739-a8a6-f272b86619f1.PNG)
+
+
+recommendations
+
+![recommendations_class_diagram](https://user-images.githubusercontent.com/92608156/171053706-a52d3c99-6a9d-412d-8872-9ae6c75b10e5.PNG)
+
+
 
 registration
 
-![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/169362267-ea7a153a-3dbe-4409-b01b-b6c0529e4554.PNG)
+![registration_class_diagram](https://user-images.githubusercontent.com/92608156/171053742-8c163ddf-7dfe-4965-88c2-082283a8183e.PNG)
+
 
 userDetails
 
-![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/169360848-a14ce1ca-9ce7-4e9d-bf9e-cb895f9d3ee4.PNG)
+![userDetails_class_diagram](https://user-images.githubusercontent.com/92608156/171053767-5954fc74-60c3-4bc5-96ea-973d5c365b76.PNG)
+
 
 server
 
