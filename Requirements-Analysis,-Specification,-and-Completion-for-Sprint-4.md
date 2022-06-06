@@ -227,8 +227,12 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Back-End ###
 * Michael
-
+1.Worked on cookies 
+2.Worked on displaying orders 
+3.Worked on logic for details page
 * Ama
+1.Worked on logic for details page
+
 
 * Yoshailen
 1. Implemented validation and toast messages for profile interactions.
@@ -247,6 +251,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Front-End ###
 * Michael
+1. Worked on details and order page
 
 * Hewitt
 1. Create review interface
