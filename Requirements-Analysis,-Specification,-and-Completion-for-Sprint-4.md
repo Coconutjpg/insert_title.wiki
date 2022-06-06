@@ -233,6 +233,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Yoshailen
 
 * Hewitt
+1. Implemented review system backend
 
 
 ### Database ###
@@ -247,6 +248,8 @@ The following is the list of all the tasks that the members of each group accomp
 * Michael
 
 * Hewitt
+1. Create review interface
+2. Create review cards
 
 * Nelson
 1. Fixed UI bugs and maintained the overall stylesheets of the website
