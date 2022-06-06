@@ -238,6 +238,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Database ###
 * Liam
+1. Database Management
 
 * Duran
 1. Updated documents and functions to be more aligned with the current sprint's demands
@@ -261,5 +262,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Dylan 
 
 * Liam
+1. Corrected Database tests to align with new changes
+2. Added new database tests for newly created functions
 
 * Yoshailen
