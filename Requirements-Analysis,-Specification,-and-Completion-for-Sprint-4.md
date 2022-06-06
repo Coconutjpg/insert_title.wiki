@@ -231,6 +231,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Ama
 
 * Yoshailen
+1. Implemented validation and toast messages for profile interactions.
 
 * Hewitt
 1. Implemented review system backend
@@ -256,6 +257,8 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### GitHub ###
 * Yoshailen
+1. Created a build
+2. Made a file for codecov that specifies files to ignore
 
 * Hewitt
 
@@ -268,3 +271,5 @@ The following is the list of all the tasks that the members of each group accomp
 2. Added new database tests for newly created functions
 
 * Yoshailen
+1. Wrote tests for profile validation
+2. Adjusted registration and login files to increase coverage
