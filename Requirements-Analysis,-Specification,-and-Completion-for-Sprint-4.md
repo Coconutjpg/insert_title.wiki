@@ -231,8 +231,6 @@ The following is the list of all the tasks that the members of each group accomp
 
 * Yoshailen
 
-* Dylan
-
 * Hewitt
 
 
@@ -260,7 +258,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ###  Testing ###
 * Dylan 
-
+1. Wrote tests for recommendations.js
 * Liam
 1. Corrected Database tests to align with new changes
 2. Added new database tests for newly created functions
