@@ -349,9 +349,7 @@ Activity Diagram
 ![Activitydiagram](https://user-images.githubusercontent.com/91213551/169717287-46f0f6d7-00f6-4465-a788-967aba9c8421.png)
 
 Sequence Diagram
-![SequenceDiagram](https://user-images.githubusercontent.com/91213551/169759782-9c797fc1-0475-4a6c-8978-b048596c0873.jpg)
-
-
+![sequence](https://user-images.githubusercontent.com/91213551/172144927-84b75f13-71fa-4da4-9b9a-9c0ec46d16d9.png)
 
 
 
