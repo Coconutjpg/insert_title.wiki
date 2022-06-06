@@ -215,6 +215,7 @@ The following is the list of all the tasks that the members of each group accomp
 
 ### Admin ###
 * Nelson
+1. Updated UMLs
 
 * Duran
 1. Did admin notes
@@ -248,7 +249,7 @@ The following is the list of all the tasks that the members of each group accomp
 * Hewitt
 
 * Nelson
-
+1. Fixed UI bugs and maintained the overall stylesheets of the website
 
 ### GitHub ###
 * Yoshailen
