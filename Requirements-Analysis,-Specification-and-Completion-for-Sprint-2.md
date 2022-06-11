@@ -236,6 +236,7 @@ The following is the list of all the tasks that the members of each group accomp
 1. Set up an SMTP server
 
 * Ama
+  Implemented "field is required" check for the registration page in order to highlight the field when left empty.
 
 * Yoshailen
 1. Added toast messages
@@ -259,6 +260,9 @@ The following is the list of all the tasks that the members of each group accomp
 ### Front-End ###
 * Michael
 1. Implemented registration notification via email 
+
+*Ama
+1. Validated registration page inputs from the front end and highlighted incorrect entries
 
 * Hewitt
 1. Created the Item page
