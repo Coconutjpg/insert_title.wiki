@@ -316,6 +316,10 @@ The following is the list of all the tasks that the members of each group accomp
 2. Worked on the profile page with Ama
 3. Worked on styling with Nelson
 
+*Ama
+1. Validated the amount a user can add to their credits (from the front end)
+2. Worked on the profile page with Michael
+
 * Hewitt
 1. Suggestions with Nelson
 2. Address Form
