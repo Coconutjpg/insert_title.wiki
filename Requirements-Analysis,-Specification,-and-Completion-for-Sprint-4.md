@@ -230,9 +230,9 @@ The following is the list of all the tasks that the members of each group accomp
 1.Worked on cookies 
 2.Worked on displaying orders 
 3.Worked on logic for details page
-* Ama
-1.Worked on logic for details page
 
+* Ama
+1. Implemented logic for show and update details page
 
 * Yoshailen
 1. Implemented validation and toast messages for profile interactions.
@@ -256,6 +256,9 @@ The following is the list of all the tasks that the members of each group accomp
 * Hewitt
 1. Create review interface
 2. Create review cards
+
+*Ama
+1. Created and designed show details and update details pages
 
 * Nelson
 1. Fixed UI bugs and maintained the overall stylesheets of the website
